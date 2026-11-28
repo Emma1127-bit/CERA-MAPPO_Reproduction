@@ -1,0 +1,78 @@
+% Pure presentation. Real use requires accepted source exports; this is not an acceptance receipt.
+\begingroup\fontsize{8}{9}\selectfont\setlength{\tabcolsep}{1.5pt}
+\begin{adjustwidth}{-2.25in}{0in}\centering
+\begin{longtable}{lrrrrrr}
+\caption{Descriptive cost variability across five protocol seeds.}\label{tab:supp_seed_variability}\\
+\toprule
+Study & Family & View & Method & Cases & Mean cost & Seed-mean SD \\
+\midrule
+\endfirsthead
+\toprule
+Study & Family & View & Method & Cases & Mean cost & Seed-mean SD \\
+\midrule
+\endhead
+ablations & Solomon-UAV & native & Full CERA-MAPPO & 56 & 317.48 & 14.07 \\
+ablations & Solomon-UAV & native & Without curriculum & 56 & 311.05 & 15.88 \\
+ablations & Solomon-UAV & native & Without edge bias & 56 & 333.33 & 26.01 \\
+ablations & Solomon-UAV & native & Without hard projection & 56 & 391.48 & 11.34 \\
+ablations & Solomon-UAV & native & Without native repair & 56 & 320.63 & 16.88 \\
+ablations & Solomon-UAV & native & Without workload term & 56 & 307.90 & 3.50 \\
+ablations & Solomon-UAV & shared & Full CERA-MAPPO & 56 & 317.48 & 14.07 \\
+ablations & Solomon-UAV & shared & Without curriculum & 56 & 311.05 & 15.88 \\
+ablations & Solomon-UAV & shared & Without edge bias & 56 & 333.33 & 26.01 \\
+ablations & Solomon-UAV & shared & Without hard projection & 56 & 391.48 & 11.34 \\
+ablations & Solomon-UAV & shared & Without native repair & 56 & 307.94 & 13.76 \\
+ablations & Solomon-UAV & shared & Without workload term & 56 & 307.90 & 3.50 \\
+controls & CVRPLIB-UAV & native & ACO adaptation & 50 & 217.00 & 0.87 \\
+controls & CVRPLIB-UAV & native & AM adaptation & 50 & 247.84 & 3.37 \\
+controls & CVRPLIB-UAV & native & CERA-MAPPO & 50 & 234.79 & 4.04 \\
+controls & CVRPLIB-UAV & native & DRL+LS adaptation & 50 & 230.48 & 1.47 \\
+controls & CVRPLIB-UAV & native & OR-Tools adaptation & 50 & 113.80 & 0.02 \\
+controls & CVRPLIB-UAV & native & HCV attention adaptation & 50 & 248.71 & 2.61 \\
+controls & CVRPLIB-UAV & native & Nearest feasible & 50 & 279.59 & 0.00 \\
+controls & CVRPLIB-UAV & native & Random feasible & 50 & 607.52 & 2.26 \\
+controls & CVRPLIB-UAV & shared & ACO adaptation & 50 & 209.02 & 1.23 \\
+controls & CVRPLIB-UAV & shared & AM adaptation & 50 & 232.06 & 1.76 \\
+controls & CVRPLIB-UAV & shared & CERA-MAPPO & 50 & 234.79 & 4.04 \\
+controls & CVRPLIB-UAV & shared & DRL+LS adaptation & 50 & 232.06 & 1.76 \\
+controls & CVRPLIB-UAV & shared & OR-Tools adaptation & 50 & 113.79 & 0.01 \\
+controls & CVRPLIB-UAV & shared & HCV attention adaptation & 50 & 231.72 & 2.60 \\
+controls & CVRPLIB-UAV & shared & Nearest feasible & 50 & 252.31 & 2.08 \\
+controls & CVRPLIB-UAV & shared & Random feasible & 50 & 407.10 & 1.89 \\
+controls & Homberger-UAV & native & ACO adaptation & 60 & 1314.24 & 23.70 \\
+controls & Homberger-UAV & native & AM adaptation & 60 & 809.39 & 6.77 \\
+controls & Homberger-UAV & native & CERA-MAPPO & 60 & 794.02 & 10.70 \\
+controls & Homberger-UAV & native & DRL+LS adaptation & 60 & 796.01 & 7.07 \\
+controls & Homberger-UAV & native & OR-Tools adaptation & 60 & 366.90 & 0.05 \\
+controls & Homberger-UAV & native & HCV attention adaptation & 60 & 807.31 & 12.74 \\
+controls & Homberger-UAV & native & Nearest feasible & 60 & 1246.54 & 0.00 \\
+controls & Homberger-UAV & native & Random feasible & 60 & 3220.75 & 15.79 \\
+controls & Homberger-UAV & shared & ACO adaptation & 60 & 1284.86 & 24.24 \\
+controls & Homberger-UAV & shared & AM adaptation & 60 & 795.24 & 6.60 \\
+controls & Homberger-UAV & shared & CERA-MAPPO & 60 & 794.02 & 10.70 \\
+controls & Homberger-UAV & shared & DRL+LS adaptation & 60 & 795.24 & 6.60 \\
+controls & Homberger-UAV & shared & OR-Tools adaptation & 60 & 366.90 & 0.05 \\
+controls & Homberger-UAV & shared & HCV attention adaptation & 60 & 792.46 & 11.75 \\
+controls & Homberger-UAV & shared & Nearest feasible & 60 & 1224.87 & 0.98 \\
+controls & Homberger-UAV & shared & Random feasible & 60 & 2908.82 & 13.87 \\
+controls & Solomon-UAV & native & ACO adaptation & 56 & 266.11 & 2.28 \\
+controls & Solomon-UAV & native & AM adaptation & 56 & 338.27 & 34.35 \\
+controls & Solomon-UAV & native & CERA-MAPPO & 56 & 317.48 & 14.07 \\
+controls & Solomon-UAV & native & DRL+LS adaptation & 56 & 326.54 & 31.17 \\
+controls & Solomon-UAV & native & OR-Tools adaptation & 56 & 134.59 & 0.11 \\
+controls & Solomon-UAV & native & HCV attention adaptation & 56 & 331.06 & 12.39 \\
+controls & Solomon-UAV & native & Nearest feasible & 56 & 410.86 & 0.00 \\
+controls & Solomon-UAV & native & Random feasible & 56 & 755.93 & 9.54 \\
+controls & Solomon-UAV & shared & ACO adaptation & 56 & 261.12 & 2.12 \\
+controls & Solomon-UAV & shared & AM adaptation & 56 & 324.18 & 29.60 \\
+controls & Solomon-UAV & shared & CERA-MAPPO & 56 & 317.48 & 14.07 \\
+controls & Solomon-UAV & shared & DRL+LS adaptation & 56 & 324.18 & 29.60 \\
+controls & Solomon-UAV & shared & OR-Tools adaptation & 56 & 134.59 & 0.11 \\
+controls & Solomon-UAV & shared & HCV attention adaptation & 56 & 318.46 & 11.44 \\
+controls & Solomon-UAV & shared & Nearest feasible & 56 & 396.34 & 0.97 \\
+controls & Solomon-UAV & shared & Random feasible & 56 & 636.98 & 5.63 \\
+\bottomrule
+\end{longtable}
+\par\smallskip{\footnotesize\raggedright For each seed the whole identical family case set is averaged first; the five resulting seed means have sample SD with ddof=1. Between-case SD is reported separately, using the same complete set of cases.\par}
+\end{adjustwidth}
+\endgroup

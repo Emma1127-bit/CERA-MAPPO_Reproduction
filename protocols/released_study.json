@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "study": "CERA-MAPPO",
+  "training": {
+    "main_models": 45,
+    "solomon_component_removals": 25,
+    "total": 70,
+    "epochs_per_run": 500,
+    "seeds": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+    ],
+    "protocol": "reproduction/runs/full_20261003/protocol.json",
+    "data_manifest": "reproduction/runs/full_20261003/data_manifest.json"
+  },
+  "evaluation": {
+    "test_instances": {
+      "solomon": 56,
+      "homberger": 60,
+      "cvrplib": 50
+    },
+    "sensitivity_panel": "protocols/sensitivity_panel.json",
+    "sensitivity_instances": 18,
+    "preference_settings": 11,
+    "scalability_instances": {
+      "800": 6,
+      "1000": 6
+    },
+    "record_counts": {
+      "baseline": 6640,
+      "solomon_components": 1680,
+      "sensitivity": 3960,
+      "scalability": 240,
+      "preflight": 332,
+      "fresh_graph_preprocessing": 166,
+      "total": 13018
+    }
+  },
+  "statistical_replay": {
+    "reference_directory": "result_bundle/core",
+    "reference_tables": 8
+  }
+}

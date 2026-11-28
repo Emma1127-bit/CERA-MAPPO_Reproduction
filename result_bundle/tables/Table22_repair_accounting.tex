@@ -1,0 +1,45 @@
+% Pure presentation. Real use requires accepted source exports; this is not an acceptance receipt.
+\begingroup\fontsize{8}{9}\selectfont\setlength{\tabcolsep}{1.5pt}
+\begin{adjustwidth}{-2.25in}{0in}\centering
+\begin{longtable}{lrrrrrrrr}
+\caption{Proposal accounting for all original main-control repair calls.}\label{tab:operator_diag}\\
+\toprule
+Family & Method & Repair & $P$ & $F$ & $A$ & \shortstack{Unscored or\\infeasible\\$P-F$} & \shortstack{Feasible\\rejected\\$F-A$} & \shortstack{$A/F$\\(\%)} \\
+\midrule
+\endfirsthead
+\toprule
+Family & Method & Repair & $P$ & $F$ & $A$ & \shortstack{Unscored or\\infeasible\\$P-F$} & \shortstack{Feasible\\rejected\\$F-A$} & \shortstack{$A/F$\\(\%)} \\
+\midrule
+\endhead
+\shortstack{CVRPLIB-\\UAV} & \shortstack{DRL+LS\\adaptation} & ordinary & 500 & $446.7 \pm 24.0$ & $84.1 \pm 57.2$ & $53.3 \pm 24.0$ & $362.6 \pm 77.3$ & $19.4 \pm 14.4$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{DRL+LS\\adaptation} & ordinary & 700 & $290.4 \pm 145.4$ & $44.7 \pm 30.1$ & $409.6 \pm 145.4$ & $245.7 \pm 116.5$ & $13.4 \pm 5.1$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{DRL+LS\\adaptation} & ordinary & 300 & $139.6 \pm 66.0$ & $29.4 \pm 15.1$ & $160.4 \pm 66.0$ & $110.2 \pm 53.5$ & $20.7 \pm 6.9$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{ACO\\adaptation} & shared & 500 & $448.4 \pm 23.4$ & $86.3 \pm 53.6$ & $51.6 \pm 23.4$ & $362.1 \pm 73.1$ & $19.8 \pm 13.4$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{AM\\adaptation} & shared & 500 & $446.1 \pm 23.5$ & $86.7 \pm 56.3$ & $53.9 \pm 23.5$ & $359.4 \pm 75.9$ & $20.0 \pm 14.1$ \\
+\shortstack{CVRPLIB-\\UAV} & CERA-MAPPO & shared & 500 & $445.8 \pm 24.3$ & $87.8 \pm 55.4$ & $54.2 \pm 24.3$ & $357.9 \pm 76.0$ & $20.3 \pm 14.0$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{DRL+LS\\adaptation} & shared & 500 & $446.1 \pm 23.5$ & $86.7 \pm 56.3$ & $53.9 \pm 23.5$ & $359.4 \pm 75.9$ & $20.0 \pm 14.1$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{OR-Tools\\adaptation} & shared & 500 & $405.0 \pm 47.4$ & $32.5 \pm 34.6$ & $95.0 \pm 47.4$ & $372.5 \pm 74.5$ & $8.8 \pm 10.5$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{HCV attention\\adaptation} & shared & 500 & $446.1 \pm 24.0$ & $86.1 \pm 56.8$ & $53.9 \pm 24.0$ & $360.0 \pm 77.5$ & $19.9 \pm 14.3$ \\
+\shortstack{CVRPLIB-\\UAV} & Nearest feasible & shared & 500 & $444.4 \pm 24.0$ & $92.9 \pm 52.2$ & $55.6 \pm 24.0$ & $351.5 \pm 72.6$ & $21.5 \pm 13.2$ \\
+\shortstack{CVRPLIB-\\UAV} & Random feasible & shared & 500 & $432.5 \pm 27.2$ & $148.4 \pm 31.2$ & $67.5 \pm 27.2$ & $284.1 \pm 55.1$ & $34.8 \pm 9.8$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{ACO\\adaptation} & shared & 800 & $356.6 \pm 165.6$ & $84.3 \pm 40.4$ & $443.4 \pm 165.6$ & $272.3 \pm 133.2$ & $23.3 \pm 7.2$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{AM\\adaptation} & shared & 800 & $331.6 \pm 165.7$ & $49.9 \pm 33.6$ & $468.4 \pm 165.7$ & $281.7 \pm 133.5$ & $13.2 \pm 4.9$ \\
+\shortstack{Homberger-\\UAV} & CERA-MAPPO & shared & 800 & $336.4 \pm 167.6$ & $50.6 \pm 33.6$ & $463.6 \pm 167.6$ & $285.8 \pm 135.0$ & $13.1 \pm 4.9$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{DRL+LS\\adaptation} & shared & 800 & $331.6 \pm 165.7$ & $49.9 \pm 33.6$ & $468.4 \pm 165.7$ & $281.7 \pm 133.5$ & $13.2 \pm 4.9$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{OR-Tools\\adaptation} & shared & 800 & $277.6 \pm 114.0$ & $15.5 \pm 9.7$ & $522.4 \pm 114.0$ & $262.1 \pm 105.9$ & $5.2 \pm 2.3$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{HCV attention\\adaptation} & shared & 800 & $331.3 \pm 167.0$ & $50.2 \pm 34.2$ & $468.7 \pm 167.0$ & $281.1 \pm 134.1$ & $13.2 \pm 5.1$ \\
+\shortstack{Homberger-\\UAV} & Nearest feasible & shared & 800 & $354.9 \pm 162.4$ & $74.3 \pm 35.0$ & $445.1 \pm 162.4$ & $280.5 \pm 137.5$ & $20.9 \pm 7.4$ \\
+\shortstack{Homberger-\\UAV} & Random feasible & shared & 800 & $355.1 \pm 157.1$ & $155.2 \pm 58.3$ & $444.9 \pm 157.1$ & $199.9 \pm 102.8$ & $45.1 \pm 5.5$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{ACO\\adaptation} & shared & 400 & $197.3 \pm 87.3$ & $44.0 \pm 18.9$ & $202.7 \pm 87.3$ & $153.3 \pm 75.1$ & $23.1 \pm 8.6$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{AM\\adaptation} & shared & 400 & $186.3 \pm 87.9$ & $38.1 \pm 19.4$ & $213.7 \pm 87.9$ & $148.2 \pm 71.7$ & $20.2 \pm 6.4$ \\
+\shortstack{Solomon-\\UAV} & CERA-MAPPO & shared & 400 & $188.0 \pm 87.5$ & $39.2 \pm 20.2$ & $212.0 \pm 87.5$ & $148.9 \pm 72.1$ & $20.6 \pm 7.2$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{DRL+LS\\adaptation} & shared & 400 & $186.3 \pm 87.9$ & $38.1 \pm 19.4$ & $213.7 \pm 87.9$ & $148.2 \pm 71.7$ & $20.2 \pm 6.4$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{OR-Tools\\adaptation} & shared & 400 & $155.6 \pm 63.9$ & $7.0 \pm 7.1$ & $244.4 \pm 63.9$ & $148.6 \pm 59.2$ & $3.9 \pm 3.5$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{HCV attention\\adaptation} & shared & 400 & $188.3 \pm 87.2$ & $38.7 \pm 19.1$ & $211.7 \pm 87.2$ & $149.6 \pm 71.6$ & $20.3 \pm 6.5$ \\
+\shortstack{Solomon-\\UAV} & Nearest feasible & shared & 400 & $203.1 \pm 78.5$ & $53.6 \pm 18.4$ & $196.9 \pm 78.5$ & $149.5 \pm 69.1$ & $27.7 \pm 10.1$ \\
+\shortstack{Solomon-\\UAV} & Random feasible & shared & 400 & $193.4 \pm 77.1$ & $83.1 \pm 27.5$ & $206.6 \pm 77.1$ & $110.3 \pm 52.0$ & $44.4 \pm 6.0$ \\
+\bottomrule
+\end{longtable}
+\par\smallskip{\footnotesize\raggedright All27 groups: eight separately executed shared-repair methods per family and ordinary repair only for DRL. P counts every budget attempt; F is the number of scored feasible proposals(moves length); A is accepted among F. P-F combines structural skips and infeasible proposals and is not decomposed into causes. F-A counts feasible proposals rejected. Shared budgets are400/800/500; ordinary DRL budgets300/700/500 for Solomon/Homberger/CVRPLIB. Means and sample SD describe five-seed case means, then all56/60/50 cases. P is fixed, with zero SD. Accepted/feasible rates retain undefined F=0 and their defined counts in the supporting rate table. CERA same-record native/shared repair is counted once; AM/DRL shared executions are retained separately despite controlled duplicate outcomes.\par}
+\end{adjustwidth}
+\endgroup

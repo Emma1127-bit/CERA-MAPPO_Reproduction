@@ -1,0 +1,26 @@
+% Pure presentation. Real use requires accepted source exports; this is not an acceptance receipt.
+\begin{table}[!htbp]
+\begingroup\fontsize{8}{10}\selectfont\setlength{\tabcolsep}{3pt}
+\begin{adjustwidth}{-2.25in}{0in}\centering
+\caption{Predeclared objective weights for all 11 preference settings.}\label{tab:risk_weight}
+\begin{tabular}{lrrrrr}
+\toprule
+Setting & Distance & Energy & Delay & Risk & Station CV \\
+\midrule
+base & 1.000 & 0.550 & 0.800 & 0.450 & 0.300 \\
+distance\_x0p5 & 0.500 & 0.550 & 0.800 & 0.450 & 0.300 \\
+distance\_x2p0 & 2.000 & 0.550 & 0.800 & 0.450 & 0.300 \\
+energy\_x0p5 & 1.000 & 0.275 & 0.800 & 0.450 & 0.300 \\
+energy\_x2p0 & 1.000 & 1.100 & 0.800 & 0.450 & 0.300 \\
+delay\_x0p5 & 1.000 & 0.550 & 0.400 & 0.450 & 0.300 \\
+delay\_x2p0 & 1.000 & 0.550 & 1.600 & 0.450 & 0.300 \\
+risk\_x0p5 & 1.000 & 0.550 & 0.800 & 0.225 & 0.300 \\
+risk\_x2p0 & 1.000 & 0.550 & 0.800 & 0.900 & 0.300 \\
+station\_cv\_x0p5 & 1.000 & 0.550 & 0.800 & 0.450 & 0.150 \\
+station\_cv\_x2p0 & 1.000 & 0.550 & 0.800 & 0.450 & 0.600 \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize\raggedright Missing-customer penalty 20 remains fixed. One component at a time is multiplied by 0.5 or 2. The policies and raw routes stay fixed while weighted repair reruns.\par}
+\end{adjustwidth}
+\endgroup
+\end{table}

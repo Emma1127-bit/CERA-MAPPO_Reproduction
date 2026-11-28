@@ -1,0 +1,24 @@
+Source benchmark attribution
+
+Solomon VRPTW benchmark
+Solomon MM. Algorithms for the vehicle routing and scheduling problems with
+time window constraints. Operations Research. 1987;35(2):254–265.
+https://doi.org/10.1287/opre.35.2.254
+
+Homberger–Gehring VRPTW benchmark
+Homberger J, Gehring H. A two-phase hybrid metaheuristic for the vehicle
+routing problem with time windows. European Journal of Operational
+Research. 2005;162(1):220–238.
+https://doi.org/10.1016/j.ejor.2004.01.027
+
+Solomon and Homberger–Gehring source files are available from SINTEF.
+https://www.sintef.no/projectweb/top/vrptw/
+
+CVRPLIB
+Uchoa E, Pecin D, Pessoa A, Poggi M, Vidal T, Subramanian A. New benchmark
+instances for the capacitated vehicle routing problem. European Journal
+of Operational Research. 2017;257(3):845–858.
+https://doi.org/10.1016/j.ejor.2016.08.012
+https://vrp.galgos.inf.puc-rio.br/index.php/en/
+
+Third-party materials and dependencies retain their respective terms.

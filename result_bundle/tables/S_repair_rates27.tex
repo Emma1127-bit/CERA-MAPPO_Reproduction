@@ -1,0 +1,45 @@
+% Pure presentation. Real use requires accepted source exports; this is not an acceptance receipt.
+\begingroup\fontsize{8}{9}\selectfont\setlength{\tabcolsep}{1.5pt}
+\begin{adjustwidth}{-2.25in}{0in}\centering
+\begin{longtable}{lrrrrrr}
+\caption{Descriptive proposal ratios with their defined denominators.}\label{tab:supp_repair_rates}\\
+\toprule
+Family & Method & Repair & $F/P$ (\%) & $A/P$ (\%) & $A/F$ (\%) & \shortstack{Defined $A/F$\\cases / records} \\
+\midrule
+\endfirsthead
+\toprule
+Family & Method & Repair & $F/P$ (\%) & $A/P$ (\%) & $A/F$ (\%) & \shortstack{Defined $A/F$\\cases / records} \\
+\midrule
+\endhead
+\shortstack{CVRPLIB-\\UAV} & \shortstack{DRL+LS\\adaptation} & ordinary & $89.3 \pm 4.8$ & $16.8 \pm 11.4$ & $19.4 \pm 14.4$ & 50 / 250 \\
+\shortstack{Homberger-\\UAV} & \shortstack{DRL+LS\\adaptation} & ordinary & $41.5 \pm 20.8$ & $6.4 \pm 4.3$ & $13.4 \pm 5.1$ & 60 / 300 \\
+\shortstack{Solomon-\\UAV} & \shortstack{DRL+LS\\adaptation} & ordinary & $46.5 \pm 22.0$ & $9.8 \pm 5.0$ & $20.7 \pm 6.9$ & 56 / 280 \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{ACO\\adaptation} & shared & $89.7 \pm 4.7$ & $17.3 \pm 10.7$ & $19.8 \pm 13.4$ & 50 / 250 \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{AM\\adaptation} & shared & $89.2 \pm 4.7$ & $17.3 \pm 11.3$ & $20.0 \pm 14.1$ & 50 / 250 \\
+\shortstack{CVRPLIB-\\UAV} & CERA-MAPPO & shared & $89.2 \pm 4.9$ & $17.6 \pm 11.1$ & $20.3 \pm 14.0$ & 50 / 250 \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{DRL+LS\\adaptation} & shared & $89.2 \pm 4.7$ & $17.3 \pm 11.3$ & $20.0 \pm 14.1$ & 50 / 250 \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{OR-Tools\\adaptation} & shared & $81.0 \pm 9.5$ & $6.5 \pm 6.9$ & $8.8 \pm 10.5$ & 50 / 250 \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{HCV attention\\adaptation} & shared & $89.2 \pm 4.8$ & $17.2 \pm 11.4$ & $19.9 \pm 14.3$ & 50 / 250 \\
+\shortstack{CVRPLIB-\\UAV} & Nearest feasible & shared & $88.9 \pm 4.8$ & $18.6 \pm 10.4$ & $21.5 \pm 13.2$ & 50 / 250 \\
+\shortstack{CVRPLIB-\\UAV} & Random feasible & shared & $86.5 \pm 5.4$ & $29.7 \pm 6.2$ & $34.8 \pm 9.8$ & 50 / 250 \\
+\shortstack{Homberger-\\UAV} & \shortstack{ACO\\adaptation} & shared & $44.6 \pm 20.7$ & $10.5 \pm 5.0$ & $23.3 \pm 7.2$ & 60 / 300 \\
+\shortstack{Homberger-\\UAV} & \shortstack{AM\\adaptation} & shared & $41.5 \pm 20.7$ & $6.2 \pm 4.2$ & $13.2 \pm 4.9$ & 60 / 300 \\
+\shortstack{Homberger-\\UAV} & CERA-MAPPO & shared & $42.0 \pm 20.9$ & $6.3 \pm 4.2$ & $13.1 \pm 4.9$ & 60 / 300 \\
+\shortstack{Homberger-\\UAV} & \shortstack{DRL+LS\\adaptation} & shared & $41.5 \pm 20.7$ & $6.2 \pm 4.2$ & $13.2 \pm 4.9$ & 60 / 300 \\
+\shortstack{Homberger-\\UAV} & \shortstack{OR-Tools\\adaptation} & shared & $34.7 \pm 14.2$ & $1.9 \pm 1.2$ & $5.2 \pm 2.3$ & 60 / 300 \\
+\shortstack{Homberger-\\UAV} & \shortstack{HCV attention\\adaptation} & shared & $41.4 \pm 20.9$ & $6.3 \pm 4.3$ & $13.2 \pm 5.1$ & 60 / 300 \\
+\shortstack{Homberger-\\UAV} & Nearest feasible & shared & $44.4 \pm 20.3$ & $9.3 \pm 4.4$ & $20.9 \pm 7.4$ & 60 / 300 \\
+\shortstack{Homberger-\\UAV} & Random feasible & shared & $44.4 \pm 19.6$ & $19.4 \pm 7.3$ & $45.1 \pm 5.5$ & 60 / 300 \\
+\shortstack{Solomon-\\UAV} & \shortstack{ACO\\adaptation} & shared & $49.3 \pm 21.8$ & $11.0 \pm 4.7$ & $23.1 \pm 8.6$ & 56 / 280 \\
+\shortstack{Solomon-\\UAV} & \shortstack{AM\\adaptation} & shared & $46.6 \pm 22.0$ & $9.5 \pm 4.9$ & $20.2 \pm 6.4$ & 56 / 280 \\
+\shortstack{Solomon-\\UAV} & CERA-MAPPO & shared & $47.0 \pm 21.9$ & $9.8 \pm 5.1$ & $20.6 \pm 7.2$ & 56 / 280 \\
+\shortstack{Solomon-\\UAV} & \shortstack{DRL+LS\\adaptation} & shared & $46.6 \pm 22.0$ & $9.5 \pm 4.9$ & $20.2 \pm 6.4$ & 56 / 280 \\
+\shortstack{Solomon-\\UAV} & \shortstack{OR-Tools\\adaptation} & shared & $38.9 \pm 16.0$ & $1.8 \pm 1.8$ & $3.9 \pm 3.5$ & 56 / 280 \\
+\shortstack{Solomon-\\UAV} & \shortstack{HCV attention\\adaptation} & shared & $47.1 \pm 21.8$ & $9.7 \pm 4.8$ & $20.3 \pm 6.5$ & 56 / 280 \\
+\shortstack{Solomon-\\UAV} & Nearest feasible & shared & $50.8 \pm 19.6$ & $13.4 \pm 4.6$ & $27.7 \pm 10.1$ & 56 / 280 \\
+\shortstack{Solomon-\\UAV} & Random feasible & shared & $48.4 \pm 19.3$ & $20.8 \pm 6.9$ & $44.4 \pm 6.0$ & 56 / 280 \\
+\bottomrule
+\end{longtable}
+\par\smallskip{\footnotesize\raggedright Original within-record ratios are averaged over defined seeds within each five-seed case and then equally over defined cases, with sample case SD. One defined case retains its mean with SD n/a; zero defined cases remain a dash. A/F is not reconstructed as a ratio of family mean counts. Null F=0 rates remain unmeasured rather than zero. Percentages convert once; no new test or confidence interval is computed.\par}
+\end{adjustwidth}
+\endgroup

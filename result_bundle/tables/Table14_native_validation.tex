@@ -1,0 +1,24 @@
+% Pure presentation. Real use requires accepted source exports; this is not an acceptance receipt.
+\begin{table}[!htbp]
+\begingroup\fontsize{8}{10}\selectfont\setlength{\tabcolsep}{3pt}
+\begin{adjustwidth}{-2.25in}{0in}\centering
+\caption{Native validation cost at five fixed training epochs.}\label{tab:convergence_quant}
+\begin{tabular}{lrrrrrr}
+\toprule
+Family & Architecture & 50 & 150 & 300 & 420 & 500 \\
+\midrule
+Solomon-UAV & CERA native & $425.25 \pm 26.33$ & $378.95 \pm 32.30$ & $362.70 \pm 30.29$ & $337.67 \pm 14.84$ & $325.53 \pm 12.55$ \\
+Solomon-UAV & AM adaptation & $459.27 \pm 49.46$ & $395.29 \pm 40.84$ & $387.67 \pm 25.54$ & $372.96 \pm 32.96$ & $364.48 \pm 21.20$ \\
+Solomon-UAV & HCV attention & $442.03 \pm 23.40$ & $404.26 \pm 22.61$ & $351.20 \pm 18.52$ & $375.16 \pm 28.59$ & $379.24 \pm 26.06$ \\
+Homberger-UAV & CERA native & $1457.59 \pm 337.91$ & $1674.15 \pm 901.11$ & $827.89 \pm 20.18$ & $833.58 \pm 12.21$ & $837.42 \pm 20.12$ \\
+Homberger-UAV & AM adaptation & $1657.29 \pm 484.89$ & $1179.58 \pm 453.39$ & $1167.99 \pm 714.65$ & $958.38 \pm 215.23$ & $850.25 \pm 15.04$ \\
+Homberger-UAV & HCV attention & $1481.07 \pm 200.73$ & $974.25 \pm 128.27$ & $848.31 \pm 13.99$ & $858.92 \pm 19.86$ & $849.80 \pm 21.25$ \\
+CVRPLIB-UAV & CERA native & $272.16 \pm 7.56$ & $240.87 \pm 3.98$ & $236.52 \pm 3.18$ & $238.14 \pm 4.22$ & $238.54 \pm 1.96$ \\
+CVRPLIB-UAV & AM adaptation & $287.39 \pm 6.58$ & $253.04 \pm 4.29$ & $248.35 \pm 4.67$ & $246.20 \pm 3.21$ & $248.50 \pm 1.46$ \\
+CVRPLIB-UAV & HCV attention & $290.00 \pm 9.65$ & $252.64 \pm 2.32$ & $251.12 \pm 2.84$ & $249.08 \pm 3.70$ & $248.33 \pm 3.10$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize\raggedright All45 original main jobs, five training seeds per family/architecture, and complete500-epoch validation\_cost trajectories. Cells are five-seed mean plus/minus one sample SD(ddof1), not confidence intervals. Fixed epochs50/150/300/420/500 are not test costs, validation-best checkpoints or running minima. Original CERA greedy native validation includes400/800/500 repair proposals per instance for Solomon/Homberger/CVRPLIB; AM and HCV native validation uses zero. Architecture procedures therefore retain their original native repair distinction.\par}
+\end{adjustwidth}
+\endgroup
+\end{table}

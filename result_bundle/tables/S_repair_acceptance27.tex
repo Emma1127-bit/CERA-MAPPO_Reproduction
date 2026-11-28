@@ -1,0 +1,45 @@
+% Pure presentation. Real use requires accepted source exports; this is not an acceptance receipt.
+\begingroup\fontsize{8}{9}\selectfont\setlength{\tabcolsep}{1.5pt}
+\begin{adjustwidth}{-2.25in}{0in}\centering
+\begin{longtable}{lrrrrr}
+\caption{Actual repair timing and accepted-move diagnostics.}\label{tab:supp_repair_acceptance}\\
+\toprule
+Family & Method & Repair & Repair (s) & \shortstack{Accepted move\\delta sum} & \shortstack{Accepted\\uphill moves} \\
+\midrule
+\endfirsthead
+\toprule
+Family & Method & Repair & Repair (s) & \shortstack{Accepted move\\delta sum} & \shortstack{Accepted\\uphill moves} \\
+\midrule
+\endhead
+\shortstack{CVRPLIB-\\UAV} & \shortstack{DRL+LS\\adaptation} & ordinary & $0.38 \pm 0.16$ & $-17.35 \pm 11.45$ & $37.26 \pm 31.74$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{DRL+LS\\adaptation} & ordinary & $1.59 \pm 0.65$ & $-13.37 \pm 8.38$ & $15.45 \pm 11.88$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{DRL+LS\\adaptation} & ordinary & $0.20 \pm 0.03$ & $-11.73 \pm 5.68$ & $10.86 \pm 6.77$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{ACO\\adaptation} & shared & $0.08 \pm 0.02$ & $-7.95 \pm 6.33$ & $39.37 \pm 30.84$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{AM\\adaptation} & shared & $0.38 \pm 0.15$ & $-15.76 \pm 9.86$ & $39.10 \pm 31.06$ \\
+\shortstack{CVRPLIB-\\UAV} & CERA-MAPPO & shared & $0.38 \pm 0.16$ & $-20.95 \pm 12.77$ & $38.96 \pm 31.22$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{DRL+LS\\adaptation} & shared & $0.39 \pm 0.16$ & $-15.76 \pm 9.86$ & $39.10 \pm 31.06$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{OR-Tools\\adaptation} & shared & $0.08 \pm 0.02$ & $0.26 \pm 0.40$ & $16.56 \pm 17.75$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{HCV attention\\adaptation} & shared & $0.38 \pm 0.16$ & $-16.96 \pm 12.27$ & $39.44 \pm 31.57$ \\
+\shortstack{CVRPLIB-\\UAV} & Nearest feasible & shared & $0.08 \pm 0.02$ & $-27.26 \pm 15.11$ & $40.86 \pm 29.95$ \\
+\shortstack{CVRPLIB-\\UAV} & Random feasible & shared & $0.08 \pm 0.02$ & $-200.42 \pm 61.97$ & $37.86 \pm 19.81$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{ACO\\adaptation} & shared & $0.28 \pm 0.12$ & $-29.38 \pm 19.85$ & $30.79 \pm 16.05$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{AM\\adaptation} & shared & $1.81 \pm 0.74$ & $-14.13 \pm 8.81$ & $17.43 \pm 13.25$ \\
+\shortstack{Homberger-\\UAV} & CERA-MAPPO & shared & $1.82 \pm 0.74$ & $-13.05 \pm 8.57$ & $17.65 \pm 13.16$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{DRL+LS\\adaptation} & shared & $1.82 \pm 0.73$ & $-14.13 \pm 8.81$ & $17.43 \pm 13.25$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{OR-Tools\\adaptation} & shared & $0.26 \pm 0.11$ & $0.27 \pm 0.33$ & $9.72 \pm 5.65$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{HCV attention\\adaptation} & shared & $1.82 \pm 0.74$ & $-14.82 \pm 9.16$ & $17.15 \pm 13.09$ \\
+\shortstack{Homberger-\\UAV} & Nearest feasible & shared & $0.28 \pm 0.12$ & $-21.66 \pm 9.30$ & $32.12 \pm 17.24$ \\
+\shortstack{Homberger-\\UAV} & Random feasible & shared & $0.29 \pm 0.13$ & $-311.93 \pm 103.07$ & $29.17 \pm 12.67$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{ACO\\adaptation} & shared & $0.04 \pm 0.01$ & $-4.93 \pm 2.14$ & $19.64 \pm 9.27$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{AM\\adaptation} & shared & $0.26 \pm 0.03$ & $-14.07 \pm 6.69$ & $14.59 \pm 8.81$ \\
+\shortstack{Solomon-\\UAV} & CERA-MAPPO & shared & $0.26 \pm 0.04$ & $-14.28 \pm 6.24$ & $15.27 \pm 9.41$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{DRL+LS\\adaptation} & shared & $0.26 \pm 0.03$ & $-14.07 \pm 6.69$ & $14.59 \pm 8.81$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{OR-Tools\\adaptation} & shared & $0.04 \pm 0.01$ & $0.16 \pm 0.23$ & $3.90 \pm 3.68$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{HCV attention\\adaptation} & shared & $0.26 \pm 0.03$ & $-12.56 \pm 5.53$ & $15.27 \pm 8.88$ \\
+\shortstack{Solomon-\\UAV} & Nearest feasible & shared & $0.04 \pm 0.01$ & $-14.49 \pm 8.38$ & $24.33 \pm 8.86$ \\
+\shortstack{Solomon-\\UAV} & Random feasible & shared & $0.04 \pm 0.01$ & $-118.95 \pm 32.35$ & $20.72 \pm 8.02$ \\
+\bottomrule
+\end{longtable}
+\par\smallskip{\footnotesize\raggedright Original diagnostic seconds, signed sum of accepted move deltas and accepted uphill counts retain their own five-seed case means and sample SD. Uphill annealing acceptance is allowed; delta sums are not the final best-output improvement or gain shares. CERA same-record native/shared invocation is counted once. These outer groups preserve separate AM/DRL shared executions.\par}
+\end{adjustwidth}
+\endgroup

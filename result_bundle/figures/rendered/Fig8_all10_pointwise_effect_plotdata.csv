@@ -1,0 +1,11 @@
+family,pipeline,variant,mean_comparator_minus_full,t95_ci_low,t95_ci_high,wilcoxon_p_holm,n_pairs,holm_family_size,interval,pointwise_not_Holm_adjusted,positive_favors_full
+solomon,native,no_edge_bias,15.853870956726714,7.640507568221201,24.06723434523223,0.0002395176215993157,56,5,original_paired_mean_t95_pointwise,True,True
+solomon,native,no_feasibility_projection,74.00731521220872,48.633541479133726,99.38108894528372,1.324879664137997e-07,56,5,original_paired_mean_t95_pointwise,True,True
+solomon,native,no_workload,-9.57400396221161,-15.60260377782556,-3.545404146597657,0.020297706138698326,56,5,original_paired_mean_t95_pointwise,True,True
+solomon,native,no_curriculum,-6.427150322821329,-11.615665299981107,-1.2386353456615513,0.02343504449963817,56,5,original_paired_mean_t95_pointwise,True,True
+solomon,native,no_repair,3.157192140714984,-2.6060983258100583,8.920482607240025,0.0390421505369268,56,5,original_paired_mean_t95_pointwise,True,True
+solomon,shared,no_edge_bias,15.853870956726714,7.640507568221201,24.06723434523223,0.0002395176215993157,56,5,original_paired_mean_t95_pointwise,True,True
+solomon,shared,no_feasibility_projection,74.00731521220872,48.633541479133726,99.38108894528372,1.324879664137997e-07,56,5,original_paired_mean_t95_pointwise,True,True
+solomon,shared,no_workload,-9.57400396221161,-15.60260377782556,-3.545404146597657,0.01353180409246555,56,5,original_paired_mean_t95_pointwise,True,True
+solomon,shared,no_curriculum,-6.427150322821329,-11.615665299981107,-1.2386353456615513,0.01353180409246555,56,5,original_paired_mean_t95_pointwise,True,True
+solomon,shared,no_repair,-9.53656150890667,-15.341534352019352,-3.7315886657939883,0.002473781353538682,56,5,original_paired_mean_t95_pointwise,True,True

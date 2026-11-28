@@ -1,0 +1,1321 @@
+family,method,pipeline,preference,component,component_label,unit,preference_mean,base_mean,delta_from_base,base_is_zero,operating_instances,seeds_per_instance,CI_constructed,percent_normalization
+solomon,CERA_full_reimplementation,native,base,distance_km,Distance,km,272.3656120712738,272.3656120712738,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,base,energy_model_units,Energy,model units,4.714321748153355,4.714321748153355,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,native,base,risk,Risk,risk units,21.038530727462913,21.038530727462913,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,base,station_cv,Station workload CV,CV,0.4270501393674577,0.4270501393674577,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,distance_x0p5,distance_km,Distance,km,274.0584023026488,272.3656120712738,1.6927902313749996,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,distance_x0p5,energy_model_units,Energy,model units,4.746091274096211,4.714321748153355,0.03176952594285609,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,native,distance_x0p5,risk,Risk,risk units,21.12109045753999,21.038530727462913,0.08255973007707595,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,distance_x0p5,station_cv,Station workload CV,CV,0.42817694046047183,0.4270501393674577,0.001126801093014107,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,distance_x2p0,distance_km,Distance,km,272.84085597474376,272.3656120712738,0.47524390346995915,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,distance_x2p0,energy_model_units,Energy,model units,4.727413418535293,4.714321748153355,0.013091670381937703,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,native,distance_x2p0,risk,Risk,risk units,21.08117940907375,21.038530727462913,0.04264868161083868,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,distance_x2p0,station_cv,Station workload CV,CV,0.4289091759220576,0.4270501393674577,0.0018590365545998466,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,energy_x0p5,distance_km,Distance,km,271.93207811193423,272.3656120712738,-0.4335339593395702,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,energy_x0p5,energy_model_units,Energy,model units,4.706781677055857,4.714321748153355,-0.007540071097498213,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,native,energy_x0p5,risk,Risk,risk units,21.044870504190598,21.038530727462913,0.006339776727685376,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,energy_x0p5,station_cv,Station workload CV,CV,0.42540362775256896,0.4270501393674577,-0.0016465116148887682,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,energy_x2p0,distance_km,Distance,km,272.2031789930233,272.3656120712738,-0.16243307825050124,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,energy_x2p0,energy_model_units,Energy,model units,4.708038551815227,4.714321748153355,-0.006283196338128683,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,native,energy_x2p0,risk,Risk,risk units,21.060449395570156,21.038530727462913,0.021918668107243633,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,energy_x2p0,station_cv,Station workload CV,CV,0.42649779641198265,0.4270501393674577,-0.0005523429554750714,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,delay_x0p5,distance_km,Distance,km,272.3656120712738,272.3656120712738,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,delay_x0p5,energy_model_units,Energy,model units,4.714321748153355,4.714321748153355,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,native,delay_x0p5,risk,Risk,risk units,21.038530727462913,21.038530727462913,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,delay_x0p5,station_cv,Station workload CV,CV,0.4270501393674577,0.4270501393674577,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,delay_x2p0,distance_km,Distance,km,272.3656120712738,272.3656120712738,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,delay_x2p0,energy_model_units,Energy,model units,4.714321748153355,4.714321748153355,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,native,delay_x2p0,risk,Risk,risk units,21.038530727462913,21.038530727462913,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,delay_x2p0,station_cv,Station workload CV,CV,0.4270501393674577,0.4270501393674577,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,risk_x0p5,distance_km,Distance,km,271.6528617297726,272.3656120712738,-0.7127503415011915,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,risk_x0p5,energy_model_units,Energy,model units,4.699874480426676,4.714321748153355,-0.014447267726679591,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,native,risk_x0p5,risk,Risk,risk units,21.01582528602184,21.038530727462913,-0.022705441441072338,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,risk_x0p5,station_cv,Station workload CV,CV,0.4277611087861177,0.4270501393674577,0.0007109694186600013,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,risk_x2p0,distance_km,Distance,km,272.66463028485265,272.3656120712738,0.2990182135788473,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,risk_x2p0,energy_model_units,Energy,model units,4.716505715626113,4.714321748153355,0.0021839674727575087,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,native,risk_x2p0,risk,Risk,risk units,21.047639599803755,21.038530727462913,0.009108872340842566,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,risk_x2p0,station_cv,Station workload CV,CV,0.43070797570806946,0.4270501393674577,0.003657836340611731,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,station_cv_x0p5,distance_km,Distance,km,272.3656120712738,272.3656120712738,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,station_cv_x0p5,energy_model_units,Energy,model units,4.714321748153355,4.714321748153355,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,native,station_cv_x0p5,risk,Risk,risk units,21.038530727462913,21.038530727462913,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,station_cv_x0p5,station_cv,Station workload CV,CV,0.4270501393674577,0.4270501393674577,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,station_cv_x2p0,distance_km,Distance,km,272.23800006748576,272.3656120712738,-0.1276120037880446,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,station_cv_x2p0,energy_model_units,Energy,model units,4.709924487945064,4.714321748153355,-0.0043972602082913426,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,native,station_cv_x2p0,risk,Risk,risk units,21.049008116059188,21.038530727462913,0.010477388596275006,False,6,5,False,False
+solomon,CERA_full_reimplementation,native,station_cv_x2p0,station_cv,Station workload CV,CV,0.42608809813268606,0.4270501393674577,-0.0009620412347716711,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,base,distance_km,Distance,km,272.3656120712738,272.3656120712738,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,base,energy_model_units,Energy,model units,4.714321748153355,4.714321748153355,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,shared,base,risk,Risk,risk units,21.038530727462913,21.038530727462913,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,base,station_cv,Station workload CV,CV,0.4270501393674577,0.4270501393674577,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,distance_x0p5,distance_km,Distance,km,274.0584023026488,272.3656120712738,1.6927902313749996,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,distance_x0p5,energy_model_units,Energy,model units,4.746091274096211,4.714321748153355,0.03176952594285609,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,shared,distance_x0p5,risk,Risk,risk units,21.12109045753999,21.038530727462913,0.08255973007707595,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,distance_x0p5,station_cv,Station workload CV,CV,0.42817694046047183,0.4270501393674577,0.001126801093014107,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,distance_x2p0,distance_km,Distance,km,272.84085597474376,272.3656120712738,0.47524390346995915,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,distance_x2p0,energy_model_units,Energy,model units,4.727413418535293,4.714321748153355,0.013091670381937703,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,shared,distance_x2p0,risk,Risk,risk units,21.08117940907375,21.038530727462913,0.04264868161083868,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,distance_x2p0,station_cv,Station workload CV,CV,0.4289091759220576,0.4270501393674577,0.0018590365545998466,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,energy_x0p5,distance_km,Distance,km,271.93207811193423,272.3656120712738,-0.4335339593395702,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,energy_x0p5,energy_model_units,Energy,model units,4.706781677055857,4.714321748153355,-0.007540071097498213,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,shared,energy_x0p5,risk,Risk,risk units,21.044870504190598,21.038530727462913,0.006339776727685376,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,energy_x0p5,station_cv,Station workload CV,CV,0.42540362775256896,0.4270501393674577,-0.0016465116148887682,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,energy_x2p0,distance_km,Distance,km,272.2031789930233,272.3656120712738,-0.16243307825050124,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,energy_x2p0,energy_model_units,Energy,model units,4.708038551815227,4.714321748153355,-0.006283196338128683,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,shared,energy_x2p0,risk,Risk,risk units,21.060449395570156,21.038530727462913,0.021918668107243633,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,energy_x2p0,station_cv,Station workload CV,CV,0.42649779641198265,0.4270501393674577,-0.0005523429554750714,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,delay_x0p5,distance_km,Distance,km,272.3656120712738,272.3656120712738,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,delay_x0p5,energy_model_units,Energy,model units,4.714321748153355,4.714321748153355,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,shared,delay_x0p5,risk,Risk,risk units,21.038530727462913,21.038530727462913,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,delay_x0p5,station_cv,Station workload CV,CV,0.4270501393674577,0.4270501393674577,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,delay_x2p0,distance_km,Distance,km,272.3656120712738,272.3656120712738,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,delay_x2p0,energy_model_units,Energy,model units,4.714321748153355,4.714321748153355,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,shared,delay_x2p0,risk,Risk,risk units,21.038530727462913,21.038530727462913,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,delay_x2p0,station_cv,Station workload CV,CV,0.4270501393674577,0.4270501393674577,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,risk_x0p5,distance_km,Distance,km,271.6528617297726,272.3656120712738,-0.7127503415011915,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,risk_x0p5,energy_model_units,Energy,model units,4.699874480426676,4.714321748153355,-0.014447267726679591,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,shared,risk_x0p5,risk,Risk,risk units,21.01582528602184,21.038530727462913,-0.022705441441072338,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,risk_x0p5,station_cv,Station workload CV,CV,0.4277611087861177,0.4270501393674577,0.0007109694186600013,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,risk_x2p0,distance_km,Distance,km,272.66463028485265,272.3656120712738,0.2990182135788473,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,risk_x2p0,energy_model_units,Energy,model units,4.716505715626113,4.714321748153355,0.0021839674727575087,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,shared,risk_x2p0,risk,Risk,risk units,21.047639599803755,21.038530727462913,0.009108872340842566,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,risk_x2p0,station_cv,Station workload CV,CV,0.43070797570806946,0.4270501393674577,0.003657836340611731,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,station_cv_x0p5,distance_km,Distance,km,272.3656120712738,272.3656120712738,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,station_cv_x0p5,energy_model_units,Energy,model units,4.714321748153355,4.714321748153355,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,shared,station_cv_x0p5,risk,Risk,risk units,21.038530727462913,21.038530727462913,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,station_cv_x0p5,station_cv,Station workload CV,CV,0.4270501393674577,0.4270501393674577,0.0,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,station_cv_x2p0,distance_km,Distance,km,272.23800006748576,272.3656120712738,-0.1276120037880446,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,station_cv_x2p0,energy_model_units,Energy,model units,4.709924487945064,4.714321748153355,-0.0043972602082913426,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,CERA_full_reimplementation,shared,station_cv_x2p0,risk,Risk,risk units,21.049008116059188,21.038530727462913,0.010477388596275006,False,6,5,False,False
+solomon,CERA_full_reimplementation,shared,station_cv_x2p0,station_cv,Station workload CV,CV,0.42608809813268606,0.4270501393674577,-0.0009620412347716711,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,base,distance_km,Distance,km,275.045849591189,275.045849591189,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,base,energy_model_units,Energy,model units,4.7644923085060995,4.7644923085060995,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,native,base,risk,Risk,risk units,21.009837881661053,21.009837881661053,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,base,station_cv,Station workload CV,CV,0.41174112005764824,0.41174112005764824,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,distance_x0p5,distance_km,Distance,km,275.6501189571288,275.045849591189,0.6042693659398424,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,distance_x0p5,energy_model_units,Energy,model units,4.776786811690243,4.7644923085060995,0.012294503184143935,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,native,distance_x0p5,risk,Risk,risk units,20.99975449243961,21.009837881661053,-0.010083389221442474,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,distance_x0p5,station_cv,Station workload CV,CV,0.41575168849833316,0.41174112005764824,0.004010568440684925,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,distance_x2p0,distance_km,Distance,km,276.3884570378529,275.045849591189,1.3426074466639193,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,distance_x2p0,energy_model_units,Energy,model units,4.786319417320107,4.7644923085060995,0.021827108814007623,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,native,distance_x2p0,risk,Risk,risk units,21.045654737707462,21.009837881661053,0.035816856046409384,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,distance_x2p0,station_cv,Station workload CV,CV,0.41878815748681486,0.41174112005764824,0.007047037429166625,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,energy_x0p5,distance_km,Distance,km,275.09344573726645,275.045849591189,0.04759614607746698,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,energy_x0p5,energy_model_units,Energy,model units,4.767671261759506,4.7644923085060995,0.003178953253406114,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,native,energy_x0p5,risk,Risk,risk units,21.017500523331744,21.009837881661053,0.007662641670691528,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,energy_x0p5,station_cv,Station workload CV,CV,0.40812616711986455,0.41174112005764824,-0.0036149529377836886,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,energy_x2p0,distance_km,Distance,km,276.28485522285365,275.045849591189,1.2390056316646678,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,energy_x2p0,energy_model_units,Energy,model units,4.785822790850234,4.7644923085060995,0.02133048234413426,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,native,energy_x2p0,risk,Risk,risk units,21.012776663954835,21.009837881661053,0.002938782293782083,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,energy_x2p0,station_cv,Station workload CV,CV,0.41176100542957367,0.41174112005764824,1.988537192543216e-05,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,delay_x0p5,distance_km,Distance,km,275.045849591189,275.045849591189,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,delay_x0p5,energy_model_units,Energy,model units,4.7644923085060995,4.7644923085060995,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,native,delay_x0p5,risk,Risk,risk units,21.009837881661053,21.009837881661053,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,delay_x0p5,station_cv,Station workload CV,CV,0.41174112005764824,0.41174112005764824,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,delay_x2p0,distance_km,Distance,km,275.045849591189,275.045849591189,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,delay_x2p0,energy_model_units,Energy,model units,4.7644923085060995,4.7644923085060995,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,native,delay_x2p0,risk,Risk,risk units,21.009837881661053,21.009837881661053,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,delay_x2p0,station_cv,Station workload CV,CV,0.41174112005764824,0.41174112005764824,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,risk_x0p5,distance_km,Distance,km,276.2329165722762,275.045849591189,1.1870669810872414,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,risk_x0p5,energy_model_units,Energy,model units,4.7822953541092375,4.7644923085060995,0.017803045603137946,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,native,risk_x0p5,risk,Risk,risk units,21.015368929107474,21.009837881661053,0.005531047446421411,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,risk_x0p5,station_cv,Station workload CV,CV,0.4136763214757617,0.41174112005764824,0.0019352014181134858,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,risk_x2p0,distance_km,Distance,km,275.52348311974134,275.045849591189,0.4776335285523601,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,risk_x2p0,energy_model_units,Energy,model units,4.773220715761356,4.7644923085060995,0.008728407255256698,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,native,risk_x2p0,risk,Risk,risk units,21.05880345589871,21.009837881661053,0.048965574237655574,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,risk_x2p0,station_cv,Station workload CV,CV,0.41213883227811277,0.41174112005764824,0.00039771222046453003,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,station_cv_x0p5,distance_km,Distance,km,275.045849591189,275.045849591189,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,station_cv_x0p5,energy_model_units,Energy,model units,4.7644923085060995,4.7644923085060995,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,native,station_cv_x0p5,risk,Risk,risk units,21.009837881661053,21.009837881661053,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,station_cv_x0p5,station_cv,Station workload CV,CV,0.41174112005764824,0.41174112005764824,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,station_cv_x2p0,distance_km,Distance,km,274.68932751784075,275.045849591189,-0.3565220733482306,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,station_cv_x2p0,energy_model_units,Energy,model units,4.758555094674949,4.7644923085060995,-0.005937213831150423,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,native,station_cv_x2p0,risk,Risk,risk units,21.013943503411497,21.009837881661053,0.004105621750444044,False,6,5,False,False
+solomon,DRL_LS_adaptation,native,station_cv_x2p0,station_cv,Station workload CV,CV,0.4113724087823769,0.41174112005764824,-0.0003687112752713273,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,base,distance_km,Distance,km,272.5328686347395,272.5328686347395,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,base,energy_model_units,Energy,model units,4.721065726072847,4.721065726072847,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,shared,base,risk,Risk,risk units,20.92584912562903,20.92584912562903,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,base,station_cv,Station workload CV,CV,0.40749331192350163,0.40749331192350163,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,distance_x0p5,distance_km,Distance,km,276.18202148093366,272.5328686347395,3.64915284619417,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,distance_x0p5,energy_model_units,Energy,model units,4.78221682304055,4.721065726072847,0.06115109696770382,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,shared,distance_x0p5,risk,Risk,risk units,20.936449726742516,20.92584912562903,0.01060060111348804,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,distance_x0p5,station_cv,Station workload CV,CV,0.4120338548464479,0.40749331192350163,0.004540542922946256,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,distance_x2p0,distance_km,Distance,km,273.2819048377292,272.5328686347395,0.7490362029897142,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,distance_x2p0,energy_model_units,Energy,model units,4.738598204136938,4.721065726072847,0.017532478064091528,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,shared,distance_x2p0,risk,Risk,risk units,21.038155649767848,20.92584912562903,0.1123065241388197,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,distance_x2p0,station_cv,Station workload CV,CV,0.4139232645379323,0.40749331192350163,0.0064299526144306896,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,energy_x0p5,distance_km,Distance,km,272.49688896704964,272.5328686347395,-0.035979667689844064,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,energy_x0p5,energy_model_units,Energy,model units,4.720673307572444,4.721065726072847,-0.0003924185004029468,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,shared,energy_x0p5,risk,Risk,risk units,20.93870487348855,20.92584912562903,0.012855747859521927,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,energy_x0p5,station_cv,Station workload CV,CV,0.4083892342680821,0.40749331192350163,0.0008959223445804687,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,energy_x2p0,distance_km,Distance,km,272.8021489440364,272.5328686347395,0.26928030929690294,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,energy_x2p0,energy_model_units,Energy,model units,4.725293536522135,4.721065726072847,0.004227810449288327,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,shared,energy_x2p0,risk,Risk,risk units,20.942668425322278,20.92584912562903,0.01681929969324969,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,energy_x2p0,station_cv,Station workload CV,CV,0.40939976763671176,0.40749331192350163,0.0019064557132101312,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,delay_x0p5,distance_km,Distance,km,272.5328686347395,272.5328686347395,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,delay_x0p5,energy_model_units,Energy,model units,4.721065726072847,4.721065726072847,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,shared,delay_x0p5,risk,Risk,risk units,20.92584912562903,20.92584912562903,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,delay_x0p5,station_cv,Station workload CV,CV,0.40749331192350163,0.40749331192350163,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,delay_x2p0,distance_km,Distance,km,272.5328686347395,272.5328686347395,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,delay_x2p0,energy_model_units,Energy,model units,4.721065726072847,4.721065726072847,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,shared,delay_x2p0,risk,Risk,risk units,20.92584912562903,20.92584912562903,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,delay_x2p0,station_cv,Station workload CV,CV,0.40749331192350163,0.40749331192350163,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,risk_x0p5,distance_km,Distance,km,273.68842632836555,272.5328686347395,1.155557693626065,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,risk_x0p5,energy_model_units,Energy,model units,4.740883167383224,4.721065726072847,0.019817441310377326,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,shared,risk_x0p5,risk,Risk,risk units,20.971891270078427,20.92584912562903,0.04604214444939814,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,risk_x0p5,station_cv,Station workload CV,CV,0.41074125559551966,0.40749331192350163,0.0032479436720180277,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,risk_x2p0,distance_km,Distance,km,274.0719888709286,272.5328686347395,1.5391202361890919,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,risk_x2p0,energy_model_units,Energy,model units,4.746215595226351,4.721065726072847,0.02514986915350459,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,shared,risk_x2p0,risk,Risk,risk units,20.989514280527544,20.92584912562903,0.06366515489851565,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,risk_x2p0,station_cv,Station workload CV,CV,0.409175625283277,0.40749331192350163,0.001682313359775367,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,station_cv_x0p5,distance_km,Distance,km,272.5328686347395,272.5328686347395,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,station_cv_x0p5,energy_model_units,Energy,model units,4.721065726072847,4.721065726072847,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,shared,station_cv_x0p5,risk,Risk,risk units,20.92584912562903,20.92584912562903,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,station_cv_x0p5,station_cv,Station workload CV,CV,0.40749331192350163,0.40749331192350163,0.0,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,station_cv_x2p0,distance_km,Distance,km,272.02273518146916,272.5328686347395,-0.5101334532703277,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,station_cv_x2p0,energy_model_units,Energy,model units,4.711457542946104,4.721065726072847,-0.009608183126742276,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,DRL_LS_adaptation,shared,station_cv_x2p0,risk,Risk,risk units,20.917145308419737,20.92584912562903,-0.008703817209291032,False,6,5,False,False
+solomon,DRL_LS_adaptation,shared,station_cv_x2p0,station_cv,Station workload CV,CV,0.4083010161025266,0.40749331192350163,0.0008077041790249817,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,base,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,base,energy_model_units,Energy,model units,1.9752282492712308,1.9752282492712308,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,base,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,base,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,distance_x0p5,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,distance_x0p5,energy_model_units,Energy,model units,1.9752282492712308,1.9752282492712308,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,distance_x0p5,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,distance_x0p5,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,distance_x2p0,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,distance_x2p0,energy_model_units,Energy,model units,1.9752282492712308,1.9752282492712308,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,distance_x2p0,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,distance_x2p0,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,energy_x0p5,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,energy_x0p5,energy_model_units,Energy,model units,1.9752282492712308,1.9752282492712308,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,energy_x0p5,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,energy_x0p5,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,energy_x2p0,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,energy_x2p0,energy_model_units,Energy,model units,1.9752282492712308,1.9752282492712308,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,energy_x2p0,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,energy_x2p0,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,delay_x0p5,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,delay_x0p5,energy_model_units,Energy,model units,1.9752282492712308,1.9752282492712308,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,delay_x0p5,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,delay_x0p5,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,delay_x2p0,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,delay_x2p0,energy_model_units,Energy,model units,1.9752282492712308,1.9752282492712308,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,delay_x2p0,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,delay_x2p0,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,risk_x0p5,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,risk_x0p5,energy_model_units,Energy,model units,1.9752282492712308,1.9752282492712308,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,risk_x0p5,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,risk_x0p5,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,risk_x2p0,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,risk_x2p0,energy_model_units,Energy,model units,1.9752282492712308,1.9752282492712308,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,risk_x2p0,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,risk_x2p0,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,station_cv_x0p5,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,station_cv_x0p5,energy_model_units,Energy,model units,1.9752282492712308,1.9752282492712308,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,station_cv_x0p5,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,station_cv_x0p5,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,station_cv_x2p0,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,station_cv_x2p0,energy_model_units,Energy,model units,1.9752282492712308,1.9752282492712308,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,station_cv_x2p0,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,native,station_cv_x2p0,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,base,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,base,energy_model_units,Energy,model units,1.974619488579603,1.974619488579603,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,base,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,base,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,distance_x0p5,distance_km,Distance,km,121.56278417777077,121.55869860392657,0.004085573844193391,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,distance_x0p5,energy_model_units,Energy,model units,1.9752070503713284,1.974619488579603,0.0005875617917254772,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,distance_x0p5,risk,Risk,risk units,18.410787103680928,18.417392378226484,-0.006605274545556483,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,distance_x0p5,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,distance_x2p0,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,distance_x2p0,energy_model_units,Energy,model units,1.9744637814195418,1.974619488579603,-0.00015570716006108043,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,distance_x2p0,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,distance_x2p0,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,energy_x0p5,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,energy_x0p5,energy_model_units,Energy,model units,1.974619488579603,1.974619488579603,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,energy_x0p5,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,energy_x0p5,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,energy_x2p0,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,energy_x2p0,energy_model_units,Energy,model units,1.974619488579603,1.974619488579603,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,energy_x2p0,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,energy_x2p0,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,delay_x0p5,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,delay_x0p5,energy_model_units,Energy,model units,1.974619488579603,1.974619488579603,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,delay_x0p5,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,delay_x0p5,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,delay_x2p0,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,delay_x2p0,energy_model_units,Energy,model units,1.974619488579603,1.974619488579603,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,delay_x2p0,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,delay_x2p0,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,risk_x0p5,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,risk_x0p5,energy_model_units,Energy,model units,1.974619488579603,1.974619488579603,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,risk_x0p5,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,risk_x0p5,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,risk_x2p0,distance_km,Distance,km,121.56278417777077,121.55869860392657,0.004085573844193391,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,risk_x2p0,energy_model_units,Energy,model units,1.9746118157824721,1.974619488579603,-7.672797130764408e-06,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,risk_x2p0,risk,Risk,risk units,18.410787103680928,18.417392378226484,-0.006605274545556483,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,risk_x2p0,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,energy_model_units,Energy,model units,1.974619488579603,1.974619488579603,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,distance_km,Distance,km,121.55869860392657,121.55869860392657,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,energy_model_units,Energy,model units,1.974619488579603,1.974619488579603,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,risk,Risk,risk units,18.417392378226484,18.417392378226484,0.0,False,6,5,False,False
+solomon,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,station_cv,Station workload CV,CV,0.4462807041906039,0.4462807041906039,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,base,distance_km,Distance,km,230.87199729121025,230.87199729121025,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,base,energy_model_units,Energy,model units,3.99149784282495,3.99149784282495,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,native,base,risk,Risk,risk units,21.107866071193445,21.107866071193445,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,base,station_cv,Station workload CV,CV,0.40155748026924587,0.40155748026924587,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,distance_x0p5,distance_km,Distance,km,230.87199729121025,230.87199729121025,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,distance_x0p5,energy_model_units,Energy,model units,3.99149784282495,3.99149784282495,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,native,distance_x0p5,risk,Risk,risk units,21.107866071193445,21.107866071193445,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,distance_x0p5,station_cv,Station workload CV,CV,0.40155748026924587,0.40155748026924587,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,distance_x2p0,distance_km,Distance,km,230.87199729121025,230.87199729121025,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,distance_x2p0,energy_model_units,Energy,model units,3.99149784282495,3.99149784282495,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,native,distance_x2p0,risk,Risk,risk units,21.107866071193445,21.107866071193445,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,distance_x2p0,station_cv,Station workload CV,CV,0.40155748026924587,0.40155748026924587,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,energy_x0p5,distance_km,Distance,km,230.87199729121025,230.87199729121025,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,energy_x0p5,energy_model_units,Energy,model units,3.99149784282495,3.99149784282495,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,native,energy_x0p5,risk,Risk,risk units,21.107866071193445,21.107866071193445,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,energy_x0p5,station_cv,Station workload CV,CV,0.40155748026924587,0.40155748026924587,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,energy_x2p0,distance_km,Distance,km,230.87199729121025,230.87199729121025,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,energy_x2p0,energy_model_units,Energy,model units,3.99149784282495,3.99149784282495,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,native,energy_x2p0,risk,Risk,risk units,21.107866071193445,21.107866071193445,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,energy_x2p0,station_cv,Station workload CV,CV,0.40155748026924587,0.40155748026924587,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,delay_x0p5,distance_km,Distance,km,230.87199729121025,230.87199729121025,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,delay_x0p5,energy_model_units,Energy,model units,3.99149784282495,3.99149784282495,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,native,delay_x0p5,risk,Risk,risk units,21.107866071193445,21.107866071193445,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,delay_x0p5,station_cv,Station workload CV,CV,0.40155748026924587,0.40155748026924587,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,delay_x2p0,distance_km,Distance,km,230.87199729121025,230.87199729121025,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,delay_x2p0,energy_model_units,Energy,model units,3.99149784282495,3.99149784282495,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,native,delay_x2p0,risk,Risk,risk units,21.107866071193445,21.107866071193445,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,delay_x2p0,station_cv,Station workload CV,CV,0.40155748026924587,0.40155748026924587,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,risk_x0p5,distance_km,Distance,km,230.87199729121025,230.87199729121025,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,risk_x0p5,energy_model_units,Energy,model units,3.99149784282495,3.99149784282495,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,native,risk_x0p5,risk,Risk,risk units,21.107866071193445,21.107866071193445,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,risk_x0p5,station_cv,Station workload CV,CV,0.40155748026924587,0.40155748026924587,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,risk_x2p0,distance_km,Distance,km,230.87199729121025,230.87199729121025,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,risk_x2p0,energy_model_units,Energy,model units,3.99149784282495,3.99149784282495,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,native,risk_x2p0,risk,Risk,risk units,21.107866071193445,21.107866071193445,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,risk_x2p0,station_cv,Station workload CV,CV,0.40155748026924587,0.40155748026924587,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,station_cv_x0p5,distance_km,Distance,km,230.87199729121025,230.87199729121025,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,station_cv_x0p5,energy_model_units,Energy,model units,3.99149784282495,3.99149784282495,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,native,station_cv_x0p5,risk,Risk,risk units,21.107866071193445,21.107866071193445,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,station_cv_x0p5,station_cv,Station workload CV,CV,0.40155748026924587,0.40155748026924587,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,station_cv_x2p0,distance_km,Distance,km,230.87199729121025,230.87199729121025,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,station_cv_x2p0,energy_model_units,Energy,model units,3.99149784282495,3.99149784282495,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,native,station_cv_x2p0,risk,Risk,risk units,21.107866071193445,21.107866071193445,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,native,station_cv_x2p0,station_cv,Station workload CV,CV,0.40155748026924587,0.40155748026924587,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,base,distance_km,Distance,km,225.54206004155103,225.54206004155103,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,base,energy_model_units,Energy,model units,3.916038378216131,3.916038378216131,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,base,risk,Risk,risk units,21.10722439037136,21.10722439037136,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,base,station_cv,Station workload CV,CV,0.40424265642236207,0.40424265642236207,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,distance_x0p5,distance_km,Distance,km,225.49010784392598,225.54206004155103,-0.05195219762504166,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,distance_x0p5,energy_model_units,Energy,model units,3.908340539553844,3.916038378216131,-0.007697838662287015,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,distance_x0p5,risk,Risk,risk units,21.096973906256665,21.10722439037136,-0.010250484114695979,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,distance_x0p5,station_cv,Station workload CV,CV,0.4043176300421625,0.40424265642236207,7.49736198004114e-05,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,distance_x2p0,distance_km,Distance,km,225.12289644997352,225.54206004155103,-0.41916359157750094,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,distance_x2p0,energy_model_units,Energy,model units,3.90384503794035,3.916038378216131,-0.012193340275781228,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,distance_x2p0,risk,Risk,risk units,21.127577240532965,21.10722439037136,0.020352850161604152,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,distance_x2p0,station_cv,Station workload CV,CV,0.4030014962898985,0.40424265642236207,-0.001241160132463559,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,energy_x0p5,distance_km,Distance,km,225.47513743486607,225.54206004155103,-0.06692260668495464,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,energy_x0p5,energy_model_units,Energy,model units,3.915423450689598,3.916038378216131,-0.0006149275265330267,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,energy_x0p5,risk,Risk,risk units,21.10126583363295,21.10722439037136,-0.005958556738409726,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,energy_x0p5,station_cv,Station workload CV,CV,0.40407480004329727,0.40424265642236207,-0.00016785637906480133,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,energy_x2p0,distance_km,Distance,km,225.37410933284482,225.54206004155103,-0.16795070870620066,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,energy_x2p0,energy_model_units,Energy,model units,3.910444126062229,3.916038378216131,-0.0055942521539020795,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,energy_x2p0,risk,Risk,risk units,21.097870414963438,21.10722439037136,-0.009353975407922377,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,energy_x2p0,station_cv,Station workload CV,CV,0.4061777608020911,0.40424265642236207,0.0019351043797290468,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,delay_x0p5,distance_km,Distance,km,225.54206004155103,225.54206004155103,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,delay_x0p5,energy_model_units,Energy,model units,3.916038378216131,3.916038378216131,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,delay_x0p5,risk,Risk,risk units,21.10722439037136,21.10722439037136,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,delay_x0p5,station_cv,Station workload CV,CV,0.40424265642236207,0.40424265642236207,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,delay_x2p0,distance_km,Distance,km,225.54206004155103,225.54206004155103,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,delay_x2p0,energy_model_units,Energy,model units,3.916038378216131,3.916038378216131,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,delay_x2p0,risk,Risk,risk units,21.10722439037136,21.10722439037136,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,delay_x2p0,station_cv,Station workload CV,CV,0.40424265642236207,0.40424265642236207,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,risk_x0p5,distance_km,Distance,km,225.58028789894,225.54206004155103,0.03822785738898915,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,risk_x0p5,energy_model_units,Energy,model units,3.914853478775519,3.916038378216131,-0.0011848994406120639,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,risk_x0p5,risk,Risk,risk units,21.09833253041148,21.10722439037136,-0.008891859959881288,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,risk_x0p5,station_cv,Station workload CV,CV,0.4037026766178982,0.40424265642236207,-0.0005399798044638526,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,risk_x2p0,distance_km,Distance,km,225.52354708930022,225.54206004155103,-0.018512952250802073,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,risk_x2p0,energy_model_units,Energy,model units,3.9155279468871176,3.916038378216131,-0.0005104313290136275,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,risk_x2p0,risk,Risk,risk units,21.103188345674337,21.10722439037136,-0.0040360446970240105,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,risk_x2p0,station_cv,Station workload CV,CV,0.4016848791367987,0.40424265642236207,-0.0025577772855633896,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,station_cv_x0p5,distance_km,Distance,km,225.54206004155103,225.54206004155103,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,station_cv_x0p5,energy_model_units,Energy,model units,3.916038378216131,3.916038378216131,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,station_cv_x0p5,risk,Risk,risk units,21.10722439037136,21.10722439037136,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,station_cv_x0p5,station_cv,Station workload CV,CV,0.40424265642236207,0.40424265642236207,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,station_cv_x2p0,distance_km,Distance,km,225.54206004155103,225.54206004155103,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,station_cv_x2p0,energy_model_units,Energy,model units,3.916038378216131,3.916038378216131,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,station_cv_x2p0,risk,Risk,risk units,21.10722439037136,21.10722439037136,0.0,False,6,5,False,False
+solomon,ACO_corridor_adaptation,shared,station_cv_x2p0,station_cv,Station workload CV,CV,0.40424265642236207,0.40424265642236207,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,base,distance_km,Distance,km,750.467364918813,750.467364918813,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,base,energy_model_units,Energy,model units,12.85535794126793,12.85535794126793,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,native,base,risk,Risk,risk units,111.0100662589444,111.0100662589444,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,base,station_cv,Station workload CV,CV,0.3782396568078112,0.3782396568078112,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,distance_x0p5,distance_km,Distance,km,752.2817921017349,750.467364918813,1.8144271829219178,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,distance_x0p5,energy_model_units,Energy,model units,12.886840078719471,12.85535794126793,0.03148213745154038,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,native,distance_x0p5,risk,Risk,risk units,110.98225713168272,111.0100662589444,-0.02780912726169049,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,distance_x0p5,station_cv,Station workload CV,CV,0.3764335551017674,0.3782396568078112,-0.0018061017060437834,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,distance_x2p0,distance_km,Distance,km,751.5504687921471,750.467364918813,1.0831038733340392,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,distance_x2p0,energy_model_units,Energy,model units,12.870948541429689,12.85535794126793,0.015590600161758061,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,native,distance_x2p0,risk,Risk,risk units,110.97567621909421,111.0100662589444,-0.0343900398501944,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,distance_x2p0,station_cv,Station workload CV,CV,0.37807059271218035,0.3782396568078112,-0.00016906409563083313,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,energy_x0p5,distance_km,Distance,km,750.6716975084897,750.467364918813,0.20433258967671009,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,energy_x0p5,energy_model_units,Energy,model units,12.8620598069599,12.85535794126793,0.006701865691969289,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,native,energy_x0p5,risk,Risk,risk units,110.99870176949442,111.0100662589444,-0.011364489449988469,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,energy_x0p5,station_cv,Station workload CV,CV,0.3783546472776531,0.3782396568078112,0.00011499046984192463,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,energy_x2p0,distance_km,Distance,km,750.3959247112075,750.467364918813,-0.07144020760551939,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,energy_x2p0,energy_model_units,Energy,model units,12.853745706116982,12.85535794126793,-0.001612235150949104,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,native,energy_x2p0,risk,Risk,risk units,111.00503956768875,111.0100662589444,-0.005026691255650917,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,energy_x2p0,station_cv,Station workload CV,CV,0.3778548630110968,0.3782396568078112,-0.00038479379671441105,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,delay_x0p5,distance_km,Distance,km,750.467364918813,750.467364918813,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,delay_x0p5,energy_model_units,Energy,model units,12.85535794126793,12.85535794126793,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,native,delay_x0p5,risk,Risk,risk units,111.0100662589444,111.0100662589444,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,delay_x0p5,station_cv,Station workload CV,CV,0.3782396568078112,0.3782396568078112,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,delay_x2p0,distance_km,Distance,km,750.467364918813,750.467364918813,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,delay_x2p0,energy_model_units,Energy,model units,12.85535794126793,12.85535794126793,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,native,delay_x2p0,risk,Risk,risk units,111.0100662589444,111.0100662589444,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,delay_x2p0,station_cv,Station workload CV,CV,0.3782396568078112,0.3782396568078112,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,risk_x0p5,distance_km,Distance,km,750.5157487455048,750.467364918813,0.048383826691747345,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,risk_x0p5,energy_model_units,Energy,model units,12.859293230296103,12.85535794126793,0.003935289028172306,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,native,risk_x0p5,risk,Risk,risk units,111.01017316709066,111.0100662589444,0.00010690814625036182,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,risk_x0p5,station_cv,Station workload CV,CV,0.37778727118307054,0.3782396568078112,-0.0004523856247406477,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,risk_x2p0,distance_km,Distance,km,750.7973793188934,750.467364918813,0.3300144000803584,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,risk_x2p0,energy_model_units,Energy,model units,12.866664635046078,12.85535794126793,0.011306693778147192,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,native,risk_x2p0,risk,Risk,risk units,110.98870752788964,111.0100662589444,-0.021358731054760938,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,risk_x2p0,station_cv,Station workload CV,CV,0.37716349640976893,0.3782396568078112,-0.0010761603980422585,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,station_cv_x0p5,distance_km,Distance,km,750.467364918813,750.467364918813,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,station_cv_x0p5,energy_model_units,Energy,model units,12.85535794126793,12.85535794126793,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,native,station_cv_x0p5,risk,Risk,risk units,111.0100662589444,111.0100662589444,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,station_cv_x0p5,station_cv,Station workload CV,CV,0.3782396568078112,0.3782396568078112,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,station_cv_x2p0,distance_km,Distance,km,750.467364918813,750.467364918813,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,station_cv_x2p0,energy_model_units,Energy,model units,12.85535794126793,12.85535794126793,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,native,station_cv_x2p0,risk,Risk,risk units,111.0100662589444,111.0100662589444,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,native,station_cv_x2p0,station_cv,Station workload CV,CV,0.3782396568078112,0.3782396568078112,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,base,distance_km,Distance,km,750.467364918813,750.467364918813,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,base,energy_model_units,Energy,model units,12.85535794126793,12.85535794126793,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,shared,base,risk,Risk,risk units,111.0100662589444,111.0100662589444,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,base,station_cv,Station workload CV,CV,0.3782396568078112,0.3782396568078112,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,distance_x0p5,distance_km,Distance,km,752.2817921017349,750.467364918813,1.8144271829219178,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,distance_x0p5,energy_model_units,Energy,model units,12.886840078719471,12.85535794126793,0.03148213745154038,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,shared,distance_x0p5,risk,Risk,risk units,110.98225713168272,111.0100662589444,-0.02780912726169049,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,distance_x0p5,station_cv,Station workload CV,CV,0.3764335551017674,0.3782396568078112,-0.0018061017060437834,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,distance_x2p0,distance_km,Distance,km,751.5504687921471,750.467364918813,1.0831038733340392,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,distance_x2p0,energy_model_units,Energy,model units,12.870948541429689,12.85535794126793,0.015590600161758061,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,shared,distance_x2p0,risk,Risk,risk units,110.97567621909421,111.0100662589444,-0.0343900398501944,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,distance_x2p0,station_cv,Station workload CV,CV,0.37807059271218035,0.3782396568078112,-0.00016906409563083313,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,energy_x0p5,distance_km,Distance,km,750.6716975084897,750.467364918813,0.20433258967671009,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,energy_x0p5,energy_model_units,Energy,model units,12.8620598069599,12.85535794126793,0.006701865691969289,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,shared,energy_x0p5,risk,Risk,risk units,110.99870176949442,111.0100662589444,-0.011364489449988469,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,energy_x0p5,station_cv,Station workload CV,CV,0.3783546472776531,0.3782396568078112,0.00011499046984192463,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,energy_x2p0,distance_km,Distance,km,750.3959247112075,750.467364918813,-0.07144020760551939,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,energy_x2p0,energy_model_units,Energy,model units,12.853745706116982,12.85535794126793,-0.001612235150949104,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,shared,energy_x2p0,risk,Risk,risk units,111.00503956768875,111.0100662589444,-0.005026691255650917,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,energy_x2p0,station_cv,Station workload CV,CV,0.3778548630110968,0.3782396568078112,-0.00038479379671441105,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,delay_x0p5,distance_km,Distance,km,750.467364918813,750.467364918813,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,delay_x0p5,energy_model_units,Energy,model units,12.85535794126793,12.85535794126793,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,shared,delay_x0p5,risk,Risk,risk units,111.0100662589444,111.0100662589444,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,delay_x0p5,station_cv,Station workload CV,CV,0.3782396568078112,0.3782396568078112,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,delay_x2p0,distance_km,Distance,km,750.467364918813,750.467364918813,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,delay_x2p0,energy_model_units,Energy,model units,12.85535794126793,12.85535794126793,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,shared,delay_x2p0,risk,Risk,risk units,111.0100662589444,111.0100662589444,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,delay_x2p0,station_cv,Station workload CV,CV,0.3782396568078112,0.3782396568078112,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,risk_x0p5,distance_km,Distance,km,750.5157487455048,750.467364918813,0.048383826691747345,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,risk_x0p5,energy_model_units,Energy,model units,12.859293230296103,12.85535794126793,0.003935289028172306,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,shared,risk_x0p5,risk,Risk,risk units,111.01017316709066,111.0100662589444,0.00010690814625036182,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,risk_x0p5,station_cv,Station workload CV,CV,0.37778727118307054,0.3782396568078112,-0.0004523856247406477,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,risk_x2p0,distance_km,Distance,km,750.7973793188934,750.467364918813,0.3300144000803584,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,risk_x2p0,energy_model_units,Energy,model units,12.866664635046078,12.85535794126793,0.011306693778147192,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,shared,risk_x2p0,risk,Risk,risk units,110.98870752788964,111.0100662589444,-0.021358731054760938,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,risk_x2p0,station_cv,Station workload CV,CV,0.37716349640976893,0.3782396568078112,-0.0010761603980422585,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,station_cv_x0p5,distance_km,Distance,km,750.467364918813,750.467364918813,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,station_cv_x0p5,energy_model_units,Energy,model units,12.85535794126793,12.85535794126793,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,shared,station_cv_x0p5,risk,Risk,risk units,111.0100662589444,111.0100662589444,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,station_cv_x0p5,station_cv,Station workload CV,CV,0.3782396568078112,0.3782396568078112,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,station_cv_x2p0,distance_km,Distance,km,750.467364918813,750.467364918813,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,station_cv_x2p0,energy_model_units,Energy,model units,12.85535794126793,12.85535794126793,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,CERA_full_reimplementation,shared,station_cv_x2p0,risk,Risk,risk units,111.0100662589444,111.0100662589444,0.0,False,6,5,False,False
+homberger,CERA_full_reimplementation,shared,station_cv_x2p0,station_cv,Station workload CV,CV,0.3782396568078112,0.3782396568078112,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,base,distance_km,Distance,km,759.6105844439074,759.6105844439074,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,base,energy_model_units,Energy,model units,13.015024874950262,13.015024874950262,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,native,base,risk,Risk,risk units,110.98759106794762,110.98759106794762,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,base,station_cv,Station workload CV,CV,0.3808417766481687,0.3808417766481687,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,distance_x0p5,distance_km,Distance,km,759.2628175840317,759.6105844439074,-0.3477668598757191,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,distance_x0p5,energy_model_units,Energy,model units,13.00578891754467,13.015024874950262,-0.009235957405591577,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,native,distance_x0p5,risk,Risk,risk units,110.92189921350548,110.98759106794762,-0.06569185444213588,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,distance_x0p5,station_cv,Station workload CV,CV,0.38204387757444325,0.3808417766481687,0.0012021009262745408,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,distance_x2p0,distance_km,Distance,km,758.3390579796065,759.6105844439074,-1.271526464300905,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,distance_x2p0,energy_model_units,Energy,model units,12.983282278047012,13.015024874950262,-0.031742596903249876,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,native,distance_x2p0,risk,Risk,risk units,110.95672197602532,110.98759106794762,-0.030869091922298253,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,distance_x2p0,station_cv,Station workload CV,CV,0.3803058452024877,0.3808417766481687,-0.0005359314456809816,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,energy_x0p5,distance_km,Distance,km,759.3550527823387,759.6105844439074,-0.25553166156873885,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,energy_x0p5,energy_model_units,Energy,model units,13.01540259239134,13.015024874950262,0.0003777174410775075,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,native,energy_x0p5,risk,Risk,risk units,110.98475090583251,110.98759106794762,-0.0028401621151061818,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,energy_x0p5,station_cv,Station workload CV,CV,0.3809241120675447,0.3808417766481687,8.233541937596733e-05,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,energy_x2p0,distance_km,Distance,km,759.2910729350239,759.6105844439074,-0.31951150888357915,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,energy_x2p0,energy_model_units,Energy,model units,13.007421457929368,13.015024874950262,-0.007603417020893843,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,native,energy_x2p0,risk,Risk,risk units,110.97472870572439,110.98759106794762,-0.012862362223231116,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,energy_x2p0,station_cv,Station workload CV,CV,0.3814597671827204,0.3808417766481687,0.0006179905345516934,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,delay_x0p5,distance_km,Distance,km,759.6105844439074,759.6105844439074,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,delay_x0p5,energy_model_units,Energy,model units,13.015024874950262,13.015024874950262,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,native,delay_x0p5,risk,Risk,risk units,110.98759106794762,110.98759106794762,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,delay_x0p5,station_cv,Station workload CV,CV,0.3808417766481687,0.3808417766481687,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,delay_x2p0,distance_km,Distance,km,759.6105844439074,759.6105844439074,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,delay_x2p0,energy_model_units,Energy,model units,13.015024874950262,13.015024874950262,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,native,delay_x2p0,risk,Risk,risk units,110.98759106794762,110.98759106794762,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,delay_x2p0,station_cv,Station workload CV,CV,0.3808417766481687,0.3808417766481687,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,risk_x0p5,distance_km,Distance,km,759.0278845901795,759.6105844439074,-0.5826998537279451,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,risk_x0p5,energy_model_units,Energy,model units,13.004183480376163,13.015024874950262,-0.010841394574098828,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,native,risk_x0p5,risk,Risk,risk units,110.9761026577476,110.98759106794762,-0.01148841020001612,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,risk_x0p5,station_cv,Station workload CV,CV,0.38023670245913554,0.3808417766481687,-0.0006050741890331612,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,risk_x2p0,distance_km,Distance,km,759.7222514727831,759.6105844439074,0.11166702887567226,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,risk_x2p0,energy_model_units,Energy,model units,13.019732190516443,13.015024874950262,0.004707315566180981,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,native,risk_x2p0,risk,Risk,risk units,110.95519291201867,110.98759106794762,-0.032398155928945016,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,risk_x2p0,station_cv,Station workload CV,CV,0.3808550919752897,0.3808417766481687,1.331532712101069e-05,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,station_cv_x0p5,distance_km,Distance,km,759.6105844439074,759.6105844439074,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,station_cv_x0p5,energy_model_units,Energy,model units,13.015024874950262,13.015024874950262,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,native,station_cv_x0p5,risk,Risk,risk units,110.98759106794762,110.98759106794762,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,station_cv_x0p5,station_cv,Station workload CV,CV,0.3808417766481687,0.3808417766481687,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,station_cv_x2p0,distance_km,Distance,km,759.6105844439074,759.6105844439074,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,station_cv_x2p0,energy_model_units,Energy,model units,13.015024874950262,13.015024874950262,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,native,station_cv_x2p0,risk,Risk,risk units,110.98759106794762,110.98759106794762,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,native,station_cv_x2p0,station_cv,Station workload CV,CV,0.3808417766481687,0.3808417766481687,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,base,distance_km,Distance,km,758.3997931954831,758.3997931954831,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,base,energy_model_units,Energy,model units,12.994827382331534,12.994827382331534,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,shared,base,risk,Risk,risk units,110.96396282828636,110.96396282828636,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,base,station_cv,Station workload CV,CV,0.3819412876694312,0.3819412876694312,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,distance_x0p5,distance_km,Distance,km,760.2331873649406,758.3997931954831,1.833394169457506,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,distance_x0p5,energy_model_units,Energy,model units,13.029519175349586,12.994827382331534,0.0346917930180517,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,shared,distance_x0p5,risk,Risk,risk units,110.91596897140933,110.96396282828636,-0.04799385687702795,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,distance_x0p5,station_cv,Station workload CV,CV,0.38410033821443124,0.3819412876694312,0.002159050545000041,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,distance_x2p0,distance_km,Distance,km,756.3289720009934,758.3997931954831,-2.0708211944896675,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,distance_x2p0,energy_model_units,Energy,model units,12.952526889929901,12.994827382331534,-0.04230049240163325,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,shared,distance_x2p0,risk,Risk,risk units,110.95112001313312,110.96396282828636,-0.01284281515323471,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,distance_x2p0,station_cv,Station workload CV,CV,0.380746344279159,0.3819412876694312,-0.0011949433902722073,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,energy_x0p5,distance_km,Distance,km,757.9604861005649,758.3997931954831,-0.43930709491814923,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,energy_x0p5,energy_model_units,Energy,model units,12.99178629050566,12.994827382331534,-0.003041091825874531,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,shared,energy_x0p5,risk,Risk,risk units,110.93373221838726,110.96396282828636,-0.030230609899092542,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,energy_x0p5,station_cv,Station workload CV,CV,0.382016640612723,0.3819412876694312,7.535294329180653e-05,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,energy_x2p0,distance_km,Distance,km,758.0670245422392,758.3997931954831,-0.3327686532438747,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,energy_x2p0,energy_model_units,Energy,model units,12.987484584216288,12.994827382331534,-0.007342798115246296,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,shared,energy_x2p0,risk,Risk,risk units,110.95211378589876,110.96396282828636,-0.011849042387595432,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,energy_x2p0,station_cv,Station workload CV,CV,0.38242626761408455,0.3819412876694312,0.00048497994465335204,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,delay_x0p5,distance_km,Distance,km,758.3997931954831,758.3997931954831,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,delay_x0p5,energy_model_units,Energy,model units,12.994827382331534,12.994827382331534,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,shared,delay_x0p5,risk,Risk,risk units,110.96396282828636,110.96396282828636,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,delay_x0p5,station_cv,Station workload CV,CV,0.3819412876694312,0.3819412876694312,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,delay_x2p0,distance_km,Distance,km,758.3997931954831,758.3997931954831,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,delay_x2p0,energy_model_units,Energy,model units,12.994827382331534,12.994827382331534,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,shared,delay_x2p0,risk,Risk,risk units,110.96396282828636,110.96396282828636,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,delay_x2p0,station_cv,Station workload CV,CV,0.3819412876694312,0.3819412876694312,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,risk_x0p5,distance_km,Distance,km,758.3748196347962,758.3997931954831,-0.024973560686930796,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,risk_x0p5,energy_model_units,Energy,model units,12.998477816275946,12.994827382331534,0.0036504339444114464,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,shared,risk_x0p5,risk,Risk,risk units,110.96699824321787,110.96396282828636,0.0030354149315172663,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,risk_x0p5,station_cv,Station workload CV,CV,0.3809565251548119,0.3819412876694312,-0.0009847625146193195,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,risk_x2p0,distance_km,Distance,km,758.8151336838949,758.3997931954831,0.4153404884118572,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,risk_x2p0,energy_model_units,Energy,model units,13.005073046209802,12.994827382331534,0.010245663878267308,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,shared,risk_x2p0,risk,Risk,risk units,110.94259701444246,110.96396282828636,-0.021365813843900128,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,risk_x2p0,station_cv,Station workload CV,CV,0.3809366610631523,0.3819412876694312,-0.001004626606278869,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,station_cv_x0p5,distance_km,Distance,km,758.3997931954831,758.3997931954831,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,station_cv_x0p5,energy_model_units,Energy,model units,12.994827382331534,12.994827382331534,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,shared,station_cv_x0p5,risk,Risk,risk units,110.96396282828636,110.96396282828636,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,station_cv_x0p5,station_cv,Station workload CV,CV,0.3819412876694312,0.3819412876694312,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,station_cv_x2p0,distance_km,Distance,km,758.3997931954831,758.3997931954831,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,station_cv_x2p0,energy_model_units,Energy,model units,12.994827382331534,12.994827382331534,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,DRL_LS_adaptation,shared,station_cv_x2p0,risk,Risk,risk units,110.96396282828636,110.96396282828636,0.0,False,6,5,False,False
+homberger,DRL_LS_adaptation,shared,station_cv_x2p0,station_cv,Station workload CV,CV,0.3819412876694312,0.3819412876694312,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,base,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,base,energy_model_units,Energy,model units,5.326318708449699,5.326318708449699,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,base,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,base,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,distance_x0p5,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,distance_x0p5,energy_model_units,Energy,model units,5.326318708449699,5.326318708449699,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,distance_x0p5,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,distance_x0p5,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,distance_x2p0,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,distance_x2p0,energy_model_units,Energy,model units,5.326318708449699,5.326318708449699,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,distance_x2p0,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,distance_x2p0,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,energy_x0p5,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,energy_x0p5,energy_model_units,Energy,model units,5.326318708449699,5.326318708449699,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,energy_x0p5,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,energy_x0p5,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,energy_x2p0,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,energy_x2p0,energy_model_units,Energy,model units,5.326318708449699,5.326318708449699,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,energy_x2p0,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,energy_x2p0,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,delay_x0p5,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,delay_x0p5,energy_model_units,Energy,model units,5.326318708449699,5.326318708449699,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,delay_x0p5,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,delay_x0p5,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,delay_x2p0,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,delay_x2p0,energy_model_units,Energy,model units,5.326318708449699,5.326318708449699,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,delay_x2p0,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,delay_x2p0,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,risk_x0p5,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,risk_x0p5,energy_model_units,Energy,model units,5.326318708449699,5.326318708449699,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,risk_x0p5,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,risk_x0p5,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,risk_x2p0,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,risk_x2p0,energy_model_units,Energy,model units,5.326318708449699,5.326318708449699,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,risk_x2p0,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,risk_x2p0,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,station_cv_x0p5,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,station_cv_x0p5,energy_model_units,Energy,model units,5.326318708449699,5.326318708449699,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,station_cv_x0p5,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,station_cv_x0p5,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,station_cv_x2p0,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,station_cv_x2p0,energy_model_units,Energy,model units,5.326318708449699,5.326318708449699,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,station_cv_x2p0,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,native,station_cv_x2p0,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,base,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,base,energy_model_units,Energy,model units,5.3262994198437426,5.3262994198437426,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,base,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,base,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,distance_x0p5,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,distance_x0p5,energy_model_units,Energy,model units,5.326318708449699,5.3262994198437426,1.9288605956013782e-05,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,distance_x0p5,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,distance_x0p5,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,distance_x2p0,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,distance_x2p0,energy_model_units,Energy,model units,5.326203964995806,5.3262994198437426,-9.545484793616055e-05,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,distance_x2p0,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,distance_x2p0,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,energy_x0p5,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,energy_x0p5,energy_model_units,Energy,model units,5.3262994198437426,5.3262994198437426,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,energy_x0p5,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,energy_x0p5,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,energy_x2p0,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,energy_x2p0,energy_model_units,Energy,model units,5.3262994198437426,5.3262994198437426,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,energy_x2p0,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,energy_x2p0,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,delay_x0p5,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,delay_x0p5,energy_model_units,Energy,model units,5.3262994198437426,5.3262994198437426,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,delay_x0p5,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,delay_x0p5,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,delay_x2p0,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,delay_x2p0,energy_model_units,Energy,model units,5.3262994198437426,5.3262994198437426,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,delay_x2p0,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,delay_x2p0,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,risk_x0p5,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,risk_x0p5,energy_model_units,Energy,model units,5.3262994198437426,5.3262994198437426,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,risk_x0p5,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,risk_x0p5,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,risk_x2p0,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,risk_x2p0,energy_model_units,Energy,model units,5.3262994198437426,5.3262994198437426,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,risk_x2p0,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,risk_x2p0,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,energy_model_units,Energy,model units,5.3262994198437426,5.3262994198437426,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,distance_km,Distance,km,323.69992553331457,323.69992553331457,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,energy_model_units,Energy,model units,5.3262994198437426,5.3262994198437426,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,risk,Risk,risk units,98.08284331519361,98.08284331519361,0.0,False,6,5,False,False
+homberger,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,station_cv,Station workload CV,CV,0.40252126582016495,0.40252126582016495,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,base,distance_km,Distance,km,1062.6402598560871,1062.6402598560871,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,base,energy_model_units,Energy,model units,18.207432077367102,18.207432077367102,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,native,base,risk,Risk,risk units,111.74843541381387,111.74843541381387,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,base,station_cv,Station workload CV,CV,0.3960843475815769,0.3960843475815769,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,distance_x0p5,distance_km,Distance,km,1062.6402598560871,1062.6402598560871,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,distance_x0p5,energy_model_units,Energy,model units,18.207432077367102,18.207432077367102,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,native,distance_x0p5,risk,Risk,risk units,111.74843541381387,111.74843541381387,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,distance_x0p5,station_cv,Station workload CV,CV,0.3960843475815769,0.3960843475815769,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,distance_x2p0,distance_km,Distance,km,1062.6402598560871,1062.6402598560871,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,distance_x2p0,energy_model_units,Energy,model units,18.207432077367102,18.207432077367102,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,native,distance_x2p0,risk,Risk,risk units,111.74843541381387,111.74843541381387,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,distance_x2p0,station_cv,Station workload CV,CV,0.3960843475815769,0.3960843475815769,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,energy_x0p5,distance_km,Distance,km,1062.6402598560871,1062.6402598560871,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,energy_x0p5,energy_model_units,Energy,model units,18.207432077367102,18.207432077367102,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,native,energy_x0p5,risk,Risk,risk units,111.74843541381387,111.74843541381387,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,energy_x0p5,station_cv,Station workload CV,CV,0.3960843475815769,0.3960843475815769,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,energy_x2p0,distance_km,Distance,km,1062.6402598560871,1062.6402598560871,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,energy_x2p0,energy_model_units,Energy,model units,18.207432077367102,18.207432077367102,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,native,energy_x2p0,risk,Risk,risk units,111.74843541381387,111.74843541381387,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,energy_x2p0,station_cv,Station workload CV,CV,0.3960843475815769,0.3960843475815769,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,delay_x0p5,distance_km,Distance,km,1062.6402598560871,1062.6402598560871,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,delay_x0p5,energy_model_units,Energy,model units,18.207432077367102,18.207432077367102,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,native,delay_x0p5,risk,Risk,risk units,111.74843541381387,111.74843541381387,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,delay_x0p5,station_cv,Station workload CV,CV,0.3960843475815769,0.3960843475815769,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,delay_x2p0,distance_km,Distance,km,1062.6402598560871,1062.6402598560871,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,delay_x2p0,energy_model_units,Energy,model units,18.207432077367102,18.207432077367102,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,native,delay_x2p0,risk,Risk,risk units,111.74843541381387,111.74843541381387,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,delay_x2p0,station_cv,Station workload CV,CV,0.3960843475815769,0.3960843475815769,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,risk_x0p5,distance_km,Distance,km,1062.6402598560871,1062.6402598560871,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,risk_x0p5,energy_model_units,Energy,model units,18.207432077367102,18.207432077367102,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,native,risk_x0p5,risk,Risk,risk units,111.74843541381387,111.74843541381387,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,risk_x0p5,station_cv,Station workload CV,CV,0.3960843475815769,0.3960843475815769,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,risk_x2p0,distance_km,Distance,km,1062.6402598560871,1062.6402598560871,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,risk_x2p0,energy_model_units,Energy,model units,18.207432077367102,18.207432077367102,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,native,risk_x2p0,risk,Risk,risk units,111.74843541381387,111.74843541381387,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,risk_x2p0,station_cv,Station workload CV,CV,0.3960843475815769,0.3960843475815769,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,station_cv_x0p5,distance_km,Distance,km,1062.6402598560871,1062.6402598560871,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,station_cv_x0p5,energy_model_units,Energy,model units,18.207432077367102,18.207432077367102,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,native,station_cv_x0p5,risk,Risk,risk units,111.74843541381387,111.74843541381387,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,station_cv_x0p5,station_cv,Station workload CV,CV,0.3960843475815769,0.3960843475815769,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,station_cv_x2p0,distance_km,Distance,km,1062.6402598560871,1062.6402598560871,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,station_cv_x2p0,energy_model_units,Energy,model units,18.207432077367102,18.207432077367102,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,native,station_cv_x2p0,risk,Risk,risk units,111.74843541381387,111.74843541381387,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,native,station_cv_x2p0,station_cv,Station workload CV,CV,0.3960843475815769,0.3960843475815769,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,base,distance_km,Distance,km,1027.8572321385082,1027.8572321385082,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,base,energy_model_units,Energy,model units,17.667903675978927,17.667903675978927,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,base,risk,Risk,risk units,111.60996295970688,111.60996295970688,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,base,station_cv,Station workload CV,CV,0.3940241040443284,0.3940241040443284,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,distance_x0p5,distance_km,Distance,km,1029.1893194566057,1027.8572321385082,1.3320873180975923,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,distance_x0p5,energy_model_units,Energy,model units,17.694194948636866,17.667903675978927,0.026291272657939402,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,distance_x0p5,risk,Risk,risk units,111.58406220264192,111.60996295970688,-0.02590075706496009,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,distance_x0p5,station_cv,Station workload CV,CV,0.3973196675392357,0.3940241040443284,0.003295563494907283,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,distance_x2p0,distance_km,Distance,km,1027.8852138121938,1027.8572321385082,0.027981673685644637,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,distance_x2p0,energy_model_units,Energy,model units,17.670766002646666,17.667903675978927,0.0028623266677385573,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,distance_x2p0,risk,Risk,risk units,111.5903657552647,111.60996295970688,-0.01959720444217794,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,distance_x2p0,station_cv,Station workload CV,CV,0.39652737561807677,0.3940241040443284,0.0025032715737483557,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,energy_x0p5,distance_km,Distance,km,1029.1239742767204,1027.8572321385082,1.2667421382122939,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,energy_x0p5,energy_model_units,Energy,model units,17.700186959386013,17.667903675978927,0.03228328340708586,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,energy_x0p5,risk,Risk,risk units,111.56870320864236,111.60996295970688,-0.041259751064515626,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,energy_x0p5,station_cv,Station workload CV,CV,0.3945206758850342,0.3940241040443284,0.000496571840705784,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,energy_x2p0,distance_km,Distance,km,1028.7680799257075,1027.8572321385082,0.9108477871993728,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,energy_x2p0,energy_model_units,Energy,model units,17.675733829167775,17.667903675978927,0.007830153188848499,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,energy_x2p0,risk,Risk,risk units,111.5606811893443,111.60996295970688,-0.04928177036258319,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,energy_x2p0,station_cv,Station workload CV,CV,0.3950605391416478,0.3940241040443284,0.001036435097319377,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,delay_x0p5,distance_km,Distance,km,1027.8572321385082,1027.8572321385082,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,delay_x0p5,energy_model_units,Energy,model units,17.667903675978927,17.667903675978927,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,delay_x0p5,risk,Risk,risk units,111.60996295970688,111.60996295970688,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,delay_x0p5,station_cv,Station workload CV,CV,0.3940241040443284,0.3940241040443284,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,delay_x2p0,distance_km,Distance,km,1027.8572321385082,1027.8572321385082,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,delay_x2p0,energy_model_units,Energy,model units,17.667903675978927,17.667903675978927,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,delay_x2p0,risk,Risk,risk units,111.60996295970688,111.60996295970688,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,delay_x2p0,station_cv,Station workload CV,CV,0.3940241040443284,0.3940241040443284,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,risk_x0p5,distance_km,Distance,km,1025.2029412440925,1027.8572321385082,-2.6542908944156807,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,risk_x0p5,energy_model_units,Energy,model units,17.609579600241872,17.667903675978927,-0.05832407573705467,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,risk_x0p5,risk,Risk,risk units,111.62402981779714,111.60996295970688,0.01406685809025987,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,risk_x0p5,station_cv,Station workload CV,CV,0.3940024286588331,0.3940241040443284,-2.1675385495301125e-05,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,risk_x2p0,distance_km,Distance,km,1026.9913929818088,1027.8572321385082,-0.8658391566993942,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,risk_x2p0,energy_model_units,Energy,model units,17.65221172736452,17.667903675978927,-0.015691948614406925,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,risk_x2p0,risk,Risk,risk units,111.5615645752559,111.60996295970688,-0.04839838445097655,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,risk_x2p0,station_cv,Station workload CV,CV,0.3940566352057604,0.3940241040443284,3.2531161431981204e-05,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,station_cv_x0p5,distance_km,Distance,km,1027.8572321385082,1027.8572321385082,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,station_cv_x0p5,energy_model_units,Energy,model units,17.667903675978927,17.667903675978927,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,station_cv_x0p5,risk,Risk,risk units,111.60996295970688,111.60996295970688,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,station_cv_x0p5,station_cv,Station workload CV,CV,0.3940241040443284,0.3940241040443284,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,station_cv_x2p0,distance_km,Distance,km,1027.8572321385082,1027.8572321385082,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,station_cv_x2p0,energy_model_units,Energy,model units,17.667903675978927,17.667903675978927,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,station_cv_x2p0,risk,Risk,risk units,111.60996295970688,111.60996295970688,0.0,False,6,5,False,False
+homberger,ACO_corridor_adaptation,shared,station_cv_x2p0,station_cv,Station workload CV,CV,0.3940241040443284,0.3940241040443284,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,base,distance_km,Distance,km,271.9041425470854,271.9041425470854,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,base,energy_model_units,Energy,model units,4.831037739396258,4.831037739396258,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,base,risk,Risk,risk units,26.031004073316776,26.031004073316776,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,base,station_cv,Station workload CV,CV,0.4536046627512915,0.4536046627512915,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,distance_x0p5,distance_km,Distance,km,273.87942330528296,271.9041425470854,1.9752807581975276,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,distance_x0p5,energy_model_units,Energy,model units,4.853824464325774,4.831037739396258,0.0227867249295155,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,distance_x0p5,risk,Risk,risk units,26.101095733227897,26.031004073316776,0.07009165991112098,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,distance_x0p5,station_cv,Station workload CV,CV,0.44676868392018115,0.4536046627512915,-0.0068359788311103675,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,distance_x2p0,distance_km,Distance,km,272.4411639112425,271.9041425470854,0.5370213641570558,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,distance_x2p0,energy_model_units,Energy,model units,4.835892286050341,4.831037739396258,0.004854546654082803,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,distance_x2p0,risk,Risk,risk units,25.979044437968955,26.031004073316776,-0.051959635347820665,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,distance_x2p0,station_cv,Station workload CV,CV,0.46818697758531985,0.4536046627512915,0.014582314834028332,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,energy_x0p5,distance_km,Distance,km,270.4822938286026,271.9041425470854,-1.4218487184828064,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,energy_x0p5,energy_model_units,Energy,model units,4.797084393895303,4.831037739396258,-0.0339533455009553,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,energy_x0p5,risk,Risk,risk units,26.066767813346956,26.031004073316776,0.03576374003018046,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,energy_x0p5,station_cv,Station workload CV,CV,0.46311232848278716,0.4536046627512915,0.00950766573149564,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,energy_x2p0,distance_km,Distance,km,271.97384051080127,271.9041425470854,0.06969796371583925,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,energy_x2p0,energy_model_units,Energy,model units,4.819596401509181,4.831037739396258,-0.011441337887077019,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,energy_x2p0,risk,Risk,risk units,26.019253076997796,26.031004073316776,-0.011750996318980356,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,energy_x2p0,station_cv,Station workload CV,CV,0.46183937843578776,0.4536046627512915,0.008234715684496241,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,delay_x0p5,distance_km,Distance,km,271.9041425470854,271.9041425470854,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,delay_x0p5,energy_model_units,Energy,model units,4.831037739396258,4.831037739396258,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,delay_x0p5,risk,Risk,risk units,26.031004073316776,26.031004073316776,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,delay_x0p5,station_cv,Station workload CV,CV,0.4536046627512915,0.4536046627512915,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,delay_x2p0,distance_km,Distance,km,271.9041425470854,271.9041425470854,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,delay_x2p0,energy_model_units,Energy,model units,4.831037739396258,4.831037739396258,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,delay_x2p0,risk,Risk,risk units,26.031004073316776,26.031004073316776,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,delay_x2p0,station_cv,Station workload CV,CV,0.4536046627512915,0.4536046627512915,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,risk_x0p5,distance_km,Distance,km,272.024705382273,271.9041425470854,0.12056283518757027,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,risk_x0p5,energy_model_units,Energy,model units,4.823869354500283,4.831037739396258,-0.007168384895975599,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,risk_x0p5,risk,Risk,risk units,26.00182348944337,26.031004073316776,-0.02918058387340494,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,risk_x0p5,station_cv,Station workload CV,CV,0.4527774293630564,0.4536046627512915,-0.0008272333882350935,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,risk_x2p0,distance_km,Distance,km,274.64903468365264,271.9041425470854,2.7448921365672163,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,risk_x2p0,energy_model_units,Energy,model units,4.872462679026938,4.831037739396258,0.04142493963068006,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,risk_x2p0,risk,Risk,risk units,26.011145724735968,26.031004073316776,-0.019858348580807927,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,risk_x2p0,station_cv,Station workload CV,CV,0.45500575565171103,0.4536046627512915,0.0014010929004195094,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,station_cv_x0p5,distance_km,Distance,km,271.9041425470854,271.9041425470854,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,station_cv_x0p5,energy_model_units,Energy,model units,4.831037739396258,4.831037739396258,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,station_cv_x0p5,risk,Risk,risk units,26.031004073316776,26.031004073316776,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,station_cv_x0p5,station_cv,Station workload CV,CV,0.4536046627512915,0.4536046627512915,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,station_cv_x2p0,distance_km,Distance,km,271.9041425470854,271.9041425470854,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,station_cv_x2p0,energy_model_units,Energy,model units,4.831037739396258,4.831037739396258,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,station_cv_x2p0,risk,Risk,risk units,26.031004073316776,26.031004073316776,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,native,station_cv_x2p0,station_cv,Station workload CV,CV,0.4536046627512915,0.4536046627512915,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,base,distance_km,Distance,km,271.9041425470854,271.9041425470854,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,base,energy_model_units,Energy,model units,4.831037739396258,4.831037739396258,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,base,risk,Risk,risk units,26.031004073316776,26.031004073316776,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,base,station_cv,Station workload CV,CV,0.4536046627512915,0.4536046627512915,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,distance_x0p5,distance_km,Distance,km,273.87942330528296,271.9041425470854,1.9752807581975276,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,distance_x0p5,energy_model_units,Energy,model units,4.853824464325774,4.831037739396258,0.0227867249295155,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,distance_x0p5,risk,Risk,risk units,26.101095733227897,26.031004073316776,0.07009165991112098,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,distance_x0p5,station_cv,Station workload CV,CV,0.44676868392018115,0.4536046627512915,-0.0068359788311103675,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,distance_x2p0,distance_km,Distance,km,272.4411639112425,271.9041425470854,0.5370213641570558,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,distance_x2p0,energy_model_units,Energy,model units,4.835892286050341,4.831037739396258,0.004854546654082803,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,distance_x2p0,risk,Risk,risk units,25.979044437968955,26.031004073316776,-0.051959635347820665,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,distance_x2p0,station_cv,Station workload CV,CV,0.46818697758531985,0.4536046627512915,0.014582314834028332,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,energy_x0p5,distance_km,Distance,km,270.4822938286026,271.9041425470854,-1.4218487184828064,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,energy_x0p5,energy_model_units,Energy,model units,4.797084393895303,4.831037739396258,-0.0339533455009553,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,energy_x0p5,risk,Risk,risk units,26.066767813346956,26.031004073316776,0.03576374003018046,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,energy_x0p5,station_cv,Station workload CV,CV,0.46311232848278716,0.4536046627512915,0.00950766573149564,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,energy_x2p0,distance_km,Distance,km,271.97384051080127,271.9041425470854,0.06969796371583925,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,energy_x2p0,energy_model_units,Energy,model units,4.819596401509181,4.831037739396258,-0.011441337887077019,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,energy_x2p0,risk,Risk,risk units,26.019253076997796,26.031004073316776,-0.011750996318980356,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,energy_x2p0,station_cv,Station workload CV,CV,0.46183937843578776,0.4536046627512915,0.008234715684496241,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,delay_x0p5,distance_km,Distance,km,271.9041425470854,271.9041425470854,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,delay_x0p5,energy_model_units,Energy,model units,4.831037739396258,4.831037739396258,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,delay_x0p5,risk,Risk,risk units,26.031004073316776,26.031004073316776,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,delay_x0p5,station_cv,Station workload CV,CV,0.4536046627512915,0.4536046627512915,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,delay_x2p0,distance_km,Distance,km,271.9041425470854,271.9041425470854,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,delay_x2p0,energy_model_units,Energy,model units,4.831037739396258,4.831037739396258,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,delay_x2p0,risk,Risk,risk units,26.031004073316776,26.031004073316776,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,delay_x2p0,station_cv,Station workload CV,CV,0.4536046627512915,0.4536046627512915,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,risk_x0p5,distance_km,Distance,km,272.024705382273,271.9041425470854,0.12056283518757027,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,risk_x0p5,energy_model_units,Energy,model units,4.823869354500283,4.831037739396258,-0.007168384895975599,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,risk_x0p5,risk,Risk,risk units,26.00182348944337,26.031004073316776,-0.02918058387340494,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,risk_x0p5,station_cv,Station workload CV,CV,0.4527774293630564,0.4536046627512915,-0.0008272333882350935,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,risk_x2p0,distance_km,Distance,km,274.64903468365264,271.9041425470854,2.7448921365672163,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,risk_x2p0,energy_model_units,Energy,model units,4.872462679026938,4.831037739396258,0.04142493963068006,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,risk_x2p0,risk,Risk,risk units,26.011145724735968,26.031004073316776,-0.019858348580807927,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,risk_x2p0,station_cv,Station workload CV,CV,0.45500575565171103,0.4536046627512915,0.0014010929004195094,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,station_cv_x0p5,distance_km,Distance,km,271.9041425470854,271.9041425470854,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,station_cv_x0p5,energy_model_units,Energy,model units,4.831037739396258,4.831037739396258,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,station_cv_x0p5,risk,Risk,risk units,26.031004073316776,26.031004073316776,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,station_cv_x0p5,station_cv,Station workload CV,CV,0.4536046627512915,0.4536046627512915,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,station_cv_x2p0,distance_km,Distance,km,271.9041425470854,271.9041425470854,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,station_cv_x2p0,energy_model_units,Energy,model units,4.831037739396258,4.831037739396258,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,station_cv_x2p0,risk,Risk,risk units,26.031004073316776,26.031004073316776,0.0,False,6,5,False,False
+cvrplib,CERA_full_reimplementation,shared,station_cv_x2p0,station_cv,Station workload CV,CV,0.4536046627512915,0.4536046627512915,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,base,distance_km,Distance,km,270.13177201864016,270.13177201864016,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,base,energy_model_units,Energy,model units,4.798324212407768,4.798324212407768,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,base,risk,Risk,risk units,26.037272064332758,26.037272064332758,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,base,station_cv,Station workload CV,CV,0.45341350087364535,0.45341350087364535,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,distance_x0p5,distance_km,Distance,km,268.728046439338,270.13177201864016,-1.4037255793021473,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,distance_x0p5,energy_model_units,Energy,model units,4.773041397900538,4.798324212407768,-0.025282814507229467,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,distance_x0p5,risk,Risk,risk units,26.087554274773648,26.037272064332758,0.05028221044089065,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,distance_x0p5,station_cv,Station workload CV,CV,0.4596433453693931,0.45341350087364535,0.0062298444957477606,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,distance_x2p0,distance_km,Distance,km,269.0828946537645,270.13177201864016,-1.0488773648756364,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,distance_x2p0,energy_model_units,Energy,model units,4.783338469018794,4.798324212407768,-0.014985743388973738,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,distance_x2p0,risk,Risk,risk units,26.046831205099135,26.037272064332758,0.009559140766377539,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,distance_x2p0,station_cv,Station workload CV,CV,0.4676471095986592,0.45341350087364535,0.014233608725013835,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,energy_x0p5,distance_km,Distance,km,268.9926077387442,270.13177201864016,-1.1391642798959651,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,energy_x0p5,energy_model_units,Energy,model units,4.782069845282131,4.798324212407768,-0.01625436712563655,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,energy_x0p5,risk,Risk,risk units,26.080711421600594,26.037272064332758,0.04343935726783599,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,energy_x0p5,station_cv,Station workload CV,CV,0.45553494567720976,0.45341350087364535,0.0021214448035644096,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,energy_x2p0,distance_km,Distance,km,270.5278025189705,270.13177201864016,0.39603050033031195,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,energy_x2p0,energy_model_units,Energy,model units,4.792421594827452,4.798324212407768,-0.005902617580315628,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,energy_x2p0,risk,Risk,risk units,26.051617064865926,26.037272064332758,0.014345000533168673,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,energy_x2p0,station_cv,Station workload CV,CV,0.45052452230540735,0.45341350087364535,-0.0028889785682379987,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,delay_x0p5,distance_km,Distance,km,270.13177201864016,270.13177201864016,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,delay_x0p5,energy_model_units,Energy,model units,4.798324212407768,4.798324212407768,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,delay_x0p5,risk,Risk,risk units,26.037272064332758,26.037272064332758,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,delay_x0p5,station_cv,Station workload CV,CV,0.45341350087364535,0.45341350087364535,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,delay_x2p0,distance_km,Distance,km,270.13177201864016,270.13177201864016,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,delay_x2p0,energy_model_units,Energy,model units,4.798324212407768,4.798324212407768,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,delay_x2p0,risk,Risk,risk units,26.037272064332758,26.037272064332758,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,delay_x2p0,station_cv,Station workload CV,CV,0.45341350087364535,0.45341350087364535,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,risk_x0p5,distance_km,Distance,km,269.2201483816395,270.13177201864016,-0.9116236370006732,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,risk_x0p5,energy_model_units,Energy,model units,4.783461383594509,4.798324212407768,-0.014862828813258844,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,risk_x0p5,risk,Risk,risk units,26.06120366581221,26.037272064332758,0.023931601479453946,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,risk_x0p5,station_cv,Station workload CV,CV,0.4603350123671881,0.45341350087364535,0.0069215114935427535,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,risk_x2p0,distance_km,Distance,km,268.6237036403275,270.13177201864016,-1.5080683783126574,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,risk_x2p0,energy_model_units,Energy,model units,4.770669283857616,4.798324212407768,-0.027654928550151503,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,risk_x2p0,risk,Risk,risk units,26.079298450047613,26.037272064332758,0.04202638571485551,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,risk_x2p0,station_cv,Station workload CV,CV,0.457211982632062,0.45341350087364535,0.0037984817584166275,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,station_cv_x0p5,distance_km,Distance,km,270.13177201864016,270.13177201864016,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,station_cv_x0p5,energy_model_units,Energy,model units,4.798324212407768,4.798324212407768,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,station_cv_x0p5,risk,Risk,risk units,26.037272064332758,26.037272064332758,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,station_cv_x0p5,station_cv,Station workload CV,CV,0.45341350087364535,0.45341350087364535,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,station_cv_x2p0,distance_km,Distance,km,269.95569771321664,270.13177201864016,-0.1760743054235263,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,station_cv_x2p0,energy_model_units,Energy,model units,4.793707238743999,4.798324212407768,-0.004616973663768675,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,station_cv_x2p0,risk,Risk,risk units,26.034158190208615,26.037272064332758,-0.003113874124142768,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,native,station_cv_x2p0,station_cv,Station workload CV,CV,0.45071787600206425,0.45341350087364535,-0.0026956248715810927,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,base,distance_km,Distance,km,270.55851890037644,270.55851890037644,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,base,energy_model_units,Energy,model units,4.806735784004695,4.806735784004695,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,base,risk,Risk,risk units,26.009811883681603,26.009811883681603,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,base,station_cv,Station workload CV,CV,0.4578401296196682,0.4578401296196682,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,distance_x0p5,distance_km,Distance,km,270.16013546742846,270.55851890037644,-0.3983834329479805,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,distance_x0p5,energy_model_units,Energy,model units,4.789378372853983,4.806735784004695,-0.01735741115071132,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,distance_x0p5,risk,Risk,risk units,26.02703560978153,26.009811883681603,0.01722372609992817,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,distance_x0p5,station_cv,Station workload CV,CV,0.4644072359965788,0.4578401296196682,0.006567106376910603,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,distance_x2p0,distance_km,Distance,km,268.5792584065268,270.55851890037644,-1.9792604938496652,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,distance_x2p0,energy_model_units,Energy,model units,4.775042464130345,4.806735784004695,-0.03169331987434987,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,distance_x2p0,risk,Risk,risk units,25.98339883838709,26.009811883681603,-0.026413045294514603,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,distance_x2p0,station_cv,Station workload CV,CV,0.46508233870869287,0.4578401296196682,0.007242209089024676,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,energy_x0p5,distance_km,Distance,km,269.6454890393704,270.55851890037644,-0.9130298610060663,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,energy_x0p5,energy_model_units,Energy,model units,4.79655767919583,4.806735784004695,-0.010178104808864497,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,energy_x0p5,risk,Risk,risk units,25.98761890029525,26.009811883681603,-0.022192983386354115,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,energy_x0p5,station_cv,Station workload CV,CV,0.45487995320290925,0.4578401296196682,-0.0029601764167589417,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,energy_x2p0,distance_km,Distance,km,268.6719516889896,270.55851890037644,-1.8865672113868186,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,energy_x2p0,energy_model_units,Energy,model units,4.760426902752095,4.806735784004695,-0.046308881252599576,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,energy_x2p0,risk,Risk,risk units,25.939145293026925,26.009811883681603,-0.07066659065467817,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,energy_x2p0,station_cv,Station workload CV,CV,0.45926996488415606,0.4578401296196682,0.0014298352644878665,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,delay_x0p5,distance_km,Distance,km,270.55851890037644,270.55851890037644,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,delay_x0p5,energy_model_units,Energy,model units,4.806735784004695,4.806735784004695,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,delay_x0p5,risk,Risk,risk units,26.009811883681603,26.009811883681603,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,delay_x0p5,station_cv,Station workload CV,CV,0.4578401296196682,0.4578401296196682,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,delay_x2p0,distance_km,Distance,km,270.55851890037644,270.55851890037644,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,delay_x2p0,energy_model_units,Energy,model units,4.806735784004695,4.806735784004695,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,delay_x2p0,risk,Risk,risk units,26.009811883681603,26.009811883681603,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,delay_x2p0,station_cv,Station workload CV,CV,0.4578401296196682,0.4578401296196682,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,risk_x0p5,distance_km,Distance,km,270.7414568087913,270.55851890037644,0.18293790841488544,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,risk_x0p5,energy_model_units,Energy,model units,4.807551380179909,4.806735784004695,0.000815596175214317,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,risk_x0p5,risk,Risk,risk units,25.991580101884256,26.009811883681603,-0.01823178179734697,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,risk_x0p5,station_cv,Station workload CV,CV,0.4604476561841575,0.4578401296196682,0.0026075265644893153,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,risk_x2p0,distance_km,Distance,km,267.40858759645073,270.55851890037644,-3.1499313039257117,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,risk_x2p0,energy_model_units,Energy,model units,4.749240100583615,4.806735784004695,-0.057495683421080024,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,risk_x2p0,risk,Risk,risk units,25.961476666625924,26.009811883681603,-0.04833521705567989,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,risk_x2p0,station_cv,Station workload CV,CV,0.45193671359198245,0.4578401296196682,-0.005903416027685737,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,station_cv_x0p5,distance_km,Distance,km,270.55851890037644,270.55851890037644,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,station_cv_x0p5,energy_model_units,Energy,model units,4.806735784004695,4.806735784004695,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,station_cv_x0p5,risk,Risk,risk units,26.009811883681603,26.009811883681603,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,station_cv_x0p5,station_cv,Station workload CV,CV,0.4578401296196682,0.4578401296196682,0.0,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,station_cv_x2p0,distance_km,Distance,km,271.05585826300324,270.55851890037644,0.49733936262680345,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,station_cv_x2p0,energy_model_units,Energy,model units,4.81598064929067,4.806735784004695,0.009244865285975123,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,station_cv_x2p0,risk,Risk,risk units,26.029664350862635,26.009811883681603,0.01985246718103184,False,6,5,False,False
+cvrplib,DRL_LS_adaptation,shared,station_cv_x2p0,station_cv,Station workload CV,CV,0.4577580823946823,0.4578401296196682,-8.204722498589279e-05,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,base,distance_km,Distance,km,121.8437099258699,121.8437099258699,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,base,energy_model_units,Energy,model units,2.006665260975217,2.006665260975217,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,base,risk,Risk,risk units,21.388050885732003,21.388050885732003,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,base,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,distance_x0p5,distance_km,Distance,km,121.8437099258699,121.8437099258699,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,distance_x0p5,energy_model_units,Energy,model units,2.006665260975217,2.006665260975217,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,distance_x0p5,risk,Risk,risk units,21.388050885732003,21.388050885732003,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,distance_x0p5,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,distance_x2p0,distance_km,Distance,km,121.8437099258699,121.8437099258699,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,distance_x2p0,energy_model_units,Energy,model units,2.006665260975217,2.006665260975217,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,distance_x2p0,risk,Risk,risk units,21.388050885732003,21.388050885732003,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,distance_x2p0,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,energy_x0p5,distance_km,Distance,km,121.8437099258699,121.8437099258699,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,energy_x0p5,energy_model_units,Energy,model units,2.006665260975217,2.006665260975217,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,energy_x0p5,risk,Risk,risk units,21.388050885732003,21.388050885732003,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,energy_x0p5,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,energy_x2p0,distance_km,Distance,km,121.8437099258699,121.8437099258699,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,energy_x2p0,energy_model_units,Energy,model units,2.006665260975217,2.006665260975217,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,energy_x2p0,risk,Risk,risk units,21.388050885732003,21.388050885732003,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,energy_x2p0,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,delay_x0p5,distance_km,Distance,km,121.8437099258699,121.8437099258699,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,delay_x0p5,energy_model_units,Energy,model units,2.006665260975217,2.006665260975217,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,delay_x0p5,risk,Risk,risk units,21.388050885732003,21.388050885732003,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,delay_x0p5,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,delay_x2p0,distance_km,Distance,km,121.8437099258699,121.8437099258699,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,delay_x2p0,energy_model_units,Energy,model units,2.006665260975217,2.006665260975217,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,delay_x2p0,risk,Risk,risk units,21.388050885732003,21.388050885732003,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,delay_x2p0,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,risk_x0p5,distance_km,Distance,km,121.8437099258699,121.8437099258699,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,risk_x0p5,energy_model_units,Energy,model units,2.006665260975217,2.006665260975217,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,risk_x0p5,risk,Risk,risk units,21.388050885732003,21.388050885732003,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,risk_x0p5,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,risk_x2p0,distance_km,Distance,km,121.8437099258699,121.8437099258699,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,risk_x2p0,energy_model_units,Energy,model units,2.006665260975217,2.006665260975217,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,risk_x2p0,risk,Risk,risk units,21.388050885732003,21.388050885732003,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,risk_x2p0,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,station_cv_x0p5,distance_km,Distance,km,121.8437099258699,121.8437099258699,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,station_cv_x0p5,energy_model_units,Energy,model units,2.006665260975217,2.006665260975217,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,station_cv_x0p5,risk,Risk,risk units,21.388050885732003,21.388050885732003,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,station_cv_x0p5,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,station_cv_x2p0,distance_km,Distance,km,121.8437099258699,121.8437099258699,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,station_cv_x2p0,energy_model_units,Energy,model units,2.006665260975217,2.006665260975217,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,station_cv_x2p0,risk,Risk,risk units,21.388050885732003,21.388050885732003,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,native,station_cv_x2p0,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,base,distance_km,Distance,km,121.84246422588164,121.84246422588164,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,base,energy_model_units,Energy,model units,2.004401821721176,2.004401821721176,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,base,risk,Risk,risk units,21.388620743732304,21.388620743732304,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,base,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,distance_x0p5,distance_km,Distance,km,121.84361522636327,121.84246422588164,0.0011510004816273067,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,distance_x0p5,energy_model_units,Energy,model units,2.005164701954118,2.004401821721176,0.0007628802329420203,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,distance_x0p5,risk,Risk,risk units,21.387093640092633,21.388620743732304,-0.0015271036396704574,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,distance_x0p5,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,distance_x2p0,distance_km,Distance,km,121.84028423101785,121.84246422588164,-0.002179994863794832,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,distance_x2p0,energy_model_units,Energy,model units,2.0035020389268983,2.004401821721176,-0.0008997827942778258,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,distance_x2p0,risk,Risk,risk units,21.39228968415158,21.388620743732304,0.0036689404192777886,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,distance_x2p0,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,energy_x0p5,distance_km,Distance,km,121.84246422588164,121.84246422588164,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,energy_x0p5,energy_model_units,Energy,model units,2.004285708809579,2.004401821721176,-0.00011611291159718817,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,energy_x0p5,risk,Risk,risk units,21.388620743732304,21.388620743732304,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,energy_x0p5,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,energy_x2p0,distance_km,Distance,km,121.84246422588164,121.84246422588164,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,energy_x2p0,energy_model_units,Energy,model units,2.0042527657608065,2.004401821721176,-0.0001490559603696262,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,energy_x2p0,risk,Risk,risk units,21.388620743732304,21.388620743732304,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,energy_x2p0,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,delay_x0p5,distance_km,Distance,km,121.84246422588164,121.84246422588164,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,delay_x0p5,energy_model_units,Energy,model units,2.004401821721176,2.004401821721176,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,delay_x0p5,risk,Risk,risk units,21.388620743732304,21.388620743732304,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,delay_x0p5,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,delay_x2p0,distance_km,Distance,km,121.84246422588164,121.84246422588164,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,delay_x2p0,energy_model_units,Energy,model units,2.004401821721176,2.004401821721176,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,delay_x2p0,risk,Risk,risk units,21.388620743732304,21.388620743732304,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,delay_x2p0,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,risk_x0p5,distance_km,Distance,km,121.84212273185415,121.84246422588164,-0.0003414940274950595,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,risk_x0p5,energy_model_units,Energy,model units,2.0045427761899464,2.004401821721176,0.0001409544687702713,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,risk_x0p5,risk,Risk,risk units,21.389582160907835,21.388620743732304,0.0009614171755316647,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,risk_x0p5,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,risk_x2p0,distance_km,Distance,km,121.84361522636327,121.84246422588164,0.0011510004816273067,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,risk_x2p0,energy_model_units,Energy,model units,2.0043685225890826,2.004401821721176,-3.329913209348945e-05,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,risk_x2p0,risk,Risk,risk units,21.387093640092633,21.388620743732304,-0.0015271036396704574,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,risk_x2p0,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,distance_km,Distance,km,121.84246422588164,121.84246422588164,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,energy_model_units,Energy,model units,2.004401821721176,2.004401821721176,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,risk,Risk,risk units,21.388620743732304,21.388620743732304,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,station_cv_x0p5,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,distance_km,Distance,km,121.84246422588164,121.84246422588164,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,energy_model_units,Energy,model units,2.004401821721176,2.004401821721176,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,risk,Risk,risk units,21.388620743732304,21.388620743732304,0.0,False,6,5,False,False
+cvrplib,OR_Tools_corridor_adaptation,shared,station_cv_x2p0,station_cv,Station workload CV,CV,0.4857344601749496,0.4857344601749496,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,base,distance_km,Distance,km,259.2631230073669,259.2631230073669,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,base,energy_model_units,Energy,model units,4.562347654895013,4.562347654895013,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,base,risk,Risk,risk units,25.76050859045252,25.76050859045252,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,base,station_cv,Station workload CV,CV,0.4684607146309993,0.4684607146309993,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,distance_x0p5,distance_km,Distance,km,259.2631230073669,259.2631230073669,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,distance_x0p5,energy_model_units,Energy,model units,4.562347654895013,4.562347654895013,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,distance_x0p5,risk,Risk,risk units,25.76050859045252,25.76050859045252,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,distance_x0p5,station_cv,Station workload CV,CV,0.4684607146309993,0.4684607146309993,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,distance_x2p0,distance_km,Distance,km,259.2631230073669,259.2631230073669,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,distance_x2p0,energy_model_units,Energy,model units,4.562347654895013,4.562347654895013,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,distance_x2p0,risk,Risk,risk units,25.76050859045252,25.76050859045252,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,distance_x2p0,station_cv,Station workload CV,CV,0.4684607146309993,0.4684607146309993,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,energy_x0p5,distance_km,Distance,km,259.2631230073669,259.2631230073669,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,energy_x0p5,energy_model_units,Energy,model units,4.562347654895013,4.562347654895013,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,energy_x0p5,risk,Risk,risk units,25.76050859045252,25.76050859045252,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,energy_x0p5,station_cv,Station workload CV,CV,0.4684607146309993,0.4684607146309993,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,energy_x2p0,distance_km,Distance,km,259.2631230073669,259.2631230073669,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,energy_x2p0,energy_model_units,Energy,model units,4.562347654895013,4.562347654895013,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,energy_x2p0,risk,Risk,risk units,25.76050859045252,25.76050859045252,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,energy_x2p0,station_cv,Station workload CV,CV,0.4684607146309993,0.4684607146309993,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,delay_x0p5,distance_km,Distance,km,259.2631230073669,259.2631230073669,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,delay_x0p5,energy_model_units,Energy,model units,4.562347654895013,4.562347654895013,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,delay_x0p5,risk,Risk,risk units,25.76050859045252,25.76050859045252,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,delay_x0p5,station_cv,Station workload CV,CV,0.4684607146309993,0.4684607146309993,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,delay_x2p0,distance_km,Distance,km,259.2631230073669,259.2631230073669,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,delay_x2p0,energy_model_units,Energy,model units,4.562347654895013,4.562347654895013,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,delay_x2p0,risk,Risk,risk units,25.76050859045252,25.76050859045252,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,delay_x2p0,station_cv,Station workload CV,CV,0.4684607146309993,0.4684607146309993,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,risk_x0p5,distance_km,Distance,km,259.2631230073669,259.2631230073669,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,risk_x0p5,energy_model_units,Energy,model units,4.562347654895013,4.562347654895013,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,risk_x0p5,risk,Risk,risk units,25.76050859045252,25.76050859045252,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,risk_x0p5,station_cv,Station workload CV,CV,0.4684607146309993,0.4684607146309993,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,risk_x2p0,distance_km,Distance,km,259.2631230073669,259.2631230073669,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,risk_x2p0,energy_model_units,Energy,model units,4.562347654895013,4.562347654895013,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,risk_x2p0,risk,Risk,risk units,25.76050859045252,25.76050859045252,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,risk_x2p0,station_cv,Station workload CV,CV,0.4684607146309993,0.4684607146309993,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,station_cv_x0p5,distance_km,Distance,km,259.2631230073669,259.2631230073669,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,station_cv_x0p5,energy_model_units,Energy,model units,4.562347654895013,4.562347654895013,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,station_cv_x0p5,risk,Risk,risk units,25.76050859045252,25.76050859045252,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,station_cv_x0p5,station_cv,Station workload CV,CV,0.4684607146309993,0.4684607146309993,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,station_cv_x2p0,distance_km,Distance,km,259.2631230073669,259.2631230073669,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,station_cv_x2p0,energy_model_units,Energy,model units,4.562347654895013,4.562347654895013,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,station_cv_x2p0,risk,Risk,risk units,25.76050859045252,25.76050859045252,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,native,station_cv_x2p0,station_cv,Station workload CV,CV,0.4684607146309993,0.4684607146309993,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,base,distance_km,Distance,km,246.4115917117026,246.4115917117026,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,base,energy_model_units,Energy,model units,4.362228983945158,4.362228983945158,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,base,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,base,risk,Risk,risk units,25.625619346539327,25.625619346539327,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,base,station_cv,Station workload CV,CV,0.4880563749116194,0.4880563749116194,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,distance_x0p5,distance_km,Distance,km,249.29419900423764,246.4115917117026,2.8826072925350275,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,distance_x0p5,energy_model_units,Energy,model units,4.4131186140395995,4.362228983945158,0.05088963009444125,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,distance_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,distance_x0p5,risk,Risk,risk units,25.541219935596903,25.625619346539327,-0.08439941094242442,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,distance_x0p5,station_cv,Station workload CV,CV,0.48511123087062974,0.4880563749116194,-0.0029451440409896668,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,distance_x2p0,distance_km,Distance,km,246.84726779301127,246.4115917117026,0.43567608130865665,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,distance_x2p0,energy_model_units,Energy,model units,4.375191564817084,4.362228983945158,0.012962580871925589,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,distance_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,distance_x2p0,risk,Risk,risk units,25.677172004722518,25.625619346539327,0.05155265818319066,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,distance_x2p0,station_cv,Station workload CV,CV,0.4729251853572765,0.4880563749116194,-0.015131189554342894,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,energy_x0p5,distance_km,Distance,km,247.96502558124303,246.4115917117026,1.553433869540413,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,energy_x0p5,energy_model_units,Energy,model units,4.402766107141793,4.362228983945158,0.04053712319663472,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,energy_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,energy_x0p5,risk,Risk,risk units,25.68424004212748,25.625619346539327,0.05862069558815364,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,energy_x0p5,station_cv,Station workload CV,CV,0.48511494198967836,0.4880563749116194,-0.002941432921941045,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,energy_x2p0,distance_km,Distance,km,245.8313557965504,246.4115917117026,-0.5802359151522012,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,energy_x2p0,energy_model_units,Energy,model units,4.352643819782873,4.362228983945158,-0.009585164162285054,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,energy_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,energy_x2p0,risk,Risk,risk units,25.6262097999744,25.625619346539327,0.000590453435073357,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,energy_x2p0,station_cv,Station workload CV,CV,0.4792777379848638,0.4880563749116194,-0.008778636926755623,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,delay_x0p5,distance_km,Distance,km,246.4115917117026,246.4115917117026,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,delay_x0p5,energy_model_units,Energy,model units,4.362228983945158,4.362228983945158,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,delay_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,delay_x0p5,risk,Risk,risk units,25.625619346539327,25.625619346539327,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,delay_x0p5,station_cv,Station workload CV,CV,0.4880563749116194,0.4880563749116194,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,delay_x2p0,distance_km,Distance,km,246.4115917117026,246.4115917117026,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,delay_x2p0,energy_model_units,Energy,model units,4.362228983945158,4.362228983945158,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,delay_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,delay_x2p0,risk,Risk,risk units,25.625619346539327,25.625619346539327,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,delay_x2p0,station_cv,Station workload CV,CV,0.4880563749116194,0.4880563749116194,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,risk_x0p5,distance_km,Distance,km,246.3751714525731,246.4115917117026,-0.036420259129499755,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,risk_x0p5,energy_model_units,Energy,model units,4.36371875084624,4.362228983945158,0.0014897669010816017,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,risk_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,risk_x0p5,risk,Risk,risk units,25.651059555985636,25.625619346539327,0.02544020944630887,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,risk_x0p5,station_cv,Station workload CV,CV,0.4868549660647616,0.4880563749116194,-0.001201408846857821,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,risk_x2p0,distance_km,Distance,km,246.69659664471806,246.4115917117026,0.2850049330154434,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,risk_x2p0,energy_model_units,Energy,model units,4.370417516101341,4.362228983945158,0.00818853215618276,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,risk_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,risk_x2p0,risk,Risk,risk units,25.628709396626153,25.625619346539327,0.003090050086825613,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,risk_x2p0,station_cv,Station workload CV,CV,0.48316477722807,0.4880563749116194,-0.004891597683549409,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,station_cv_x0p5,distance_km,Distance,km,246.4115917117026,246.4115917117026,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,station_cv_x0p5,energy_model_units,Energy,model units,4.362228983945158,4.362228983945158,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,station_cv_x0p5,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,station_cv_x0p5,risk,Risk,risk units,25.625619346539327,25.625619346539327,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,station_cv_x0p5,station_cv,Station workload CV,CV,0.4880563749116194,0.4880563749116194,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,station_cv_x2p0,distance_km,Distance,km,246.4115917117026,246.4115917117026,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,station_cv_x2p0,energy_model_units,Energy,model units,4.362228983945158,4.362228983945158,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,station_cv_x2p0,delay_min,Delay,min,0.0,0.0,0.0,True,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,station_cv_x2p0,risk,Risk,risk units,25.625619346539327,25.625619346539327,0.0,False,6,5,False,False
+cvrplib,ACO_corridor_adaptation,shared,station_cv_x2p0,station_cv,Station workload CV,CV,0.4880563749116194,0.4880563749116194,0.0,False,6,5,False,False

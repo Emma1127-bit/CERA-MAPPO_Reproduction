@@ -1,0 +1,31 @@
+% Pure presentation. Real use requires accepted source exports; this is not an acceptance receipt.
+\begin{table}[!htbp]
+\begingroup\fontsize{8}{10}\selectfont\setlength{\tabcolsep}{3pt}
+\begin{adjustwidth}{-2.25in}{0in}\centering
+\caption{Stress memory observations: pipeline scope.}\label{tab:memscope}
+\begin{tabular}{lrrrrrr}
+\toprule
+Customers & Method & View & \shortstack{Process RSS (MiB)\\mean / max; cases / records} & \shortstack{CUDA allocated (MiB)\\mean / max; cases / records} & \shortstack{CUDA reserved (MiB)\\mean / max; cases / records} & \shortstack{CUDA driver device (MiB)\\mean / max; cases / records} \\
+\midrule
+800 & CERA-MAPPO & native & \shortstack{2268.96 / 2633.17\\6 / 30} & \shortstack{318.32 / 350.68\\6 / 30} & \shortstack{798.20 / 1038.00\\6 / 30} & \shortstack{2623.76 / 2863.56\\6 / 30} \\
+800 & CERA-MAPPO & shared & \shortstack{2268.96 / 2633.17\\6 / 30} & \shortstack{318.32 / 350.68\\6 / 30} & \shortstack{798.20 / 1038.00\\6 / 30} & \shortstack{2623.76 / 2863.56\\6 / 30} \\
+800 & DRL+LS adaptation & native & \shortstack{2267.50 / 2624.33\\6 / 30} & \shortstack{128.27 / 137.57\\6 / 30} & \shortstack{798.40 / 1038.00\\6 / 30} & \shortstack{2623.96 / 2863.56\\6 / 30} \\
+800 & DRL+LS adaptation & shared & \shortstack{2267.50 / 2624.33\\6 / 30} & \shortstack{128.27 / 137.57\\6 / 30} & \shortstack{798.40 / 1038.00\\6 / 30} & \shortstack{2623.96 / 2863.56\\6 / 30} \\
+800 & OR-Tools adaptation & native & \shortstack{2267.90 / 2623.33\\6 / 30} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} \\
+800 & OR-Tools adaptation & shared & \shortstack{2267.90 / 2623.33\\6 / 30} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} \\
+800 & ACO adaptation & native & \shortstack{2267.90 / 2623.33\\6 / 30} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} \\
+800 & ACO adaptation & shared & \shortstack{2267.90 / 2623.33\\6 / 30} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} \\
+1000 & CERA-MAPPO & native & \shortstack{3004.23 / 3785.39\\6 / 30} & \shortstack{464.04 / 520.13\\6 / 30} & \shortstack{1770.67 / 2082.00\\6 / 30} & \shortstack{3596.23 / 3907.56\\6 / 30} \\
+1000 & CERA-MAPPO & shared & \shortstack{3004.23 / 3785.39\\6 / 30} & \shortstack{464.04 / 520.13\\6 / 30} & \shortstack{1770.67 / 2082.00\\6 / 30} & \shortstack{3596.23 / 3907.56\\6 / 30} \\
+1000 & DRL+LS adaptation & native & \shortstack{3002.94 / 3772.40\\6 / 30} & \shortstack{173.29 / 188.90\\6 / 30} & \shortstack{1770.67 / 2082.00\\6 / 30} & \shortstack{3596.23 / 3907.56\\6 / 30} \\
+1000 & DRL+LS adaptation & shared & \shortstack{3002.94 / 3772.40\\6 / 30} & \shortstack{173.29 / 188.90\\6 / 30} & \shortstack{1770.67 / 2082.00\\6 / 30} & \shortstack{3596.23 / 3907.56\\6 / 30} \\
+1000 & OR-Tools adaptation & native & \shortstack{3002.78 / 3771.40\\6 / 30} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} \\
+1000 & OR-Tools adaptation & shared & \shortstack{3002.78 / 3771.40\\6 / 30} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} \\
+1000 & ACO adaptation & native & \shortstack{2997.55 / 3771.40\\6 / 30} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} \\
+1000 & ACO adaptation & shared & \shortstack{2997.55 / 3771.40\\6 / 30} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} & \shortstack{\textemdash{} / \textemdash{}\\0 / 0} \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize\raggedright Each cell shows the original mean observed peak / maximum observed across defined seed records, followed by defined case / seed-record counts. Six cases per size and five seeds per case; means average seeds within cases then cases. Bytes convert once to MiB(2\textasciicircum{}20 bytes). RSS is sampled process RSS, not a process-tree high-water bound. CUDA allocated, reserved and whole-device driver observations differ; driver use may include other processes. Unmeasured values remain dashes, not zeros. Native/shared reuse work and are not added. Dense graph geometry is separately measured on166 corrected test instances; no stress node count or sparse-memory estimate is inferred.\par}
+\end{adjustwidth}
+\endgroup
+\end{table}

@@ -1,0 +1,31 @@
+% Pure presentation. Real use requires accepted source exports; this is not an acceptance receipt.
+\begin{table}[!htbp]
+\begingroup\fontsize{8}{10}\selectfont\setlength{\tabcolsep}{3pt}
+\begin{adjustwidth}{-2.25in}{0in}\centering
+\caption{The complete stress experiment with five fixed stations at 800 and 1000 customers.}\label{tab:scale}
+\begin{tabular}{lrrrrrr}
+\toprule
+Customers & Method & View & Cost & Served (\%) & \shortstack{Complete\\feasible (\%)} & Pipeline (s) \\
+\midrule
+800 & CERA-MAPPO & native & $2165.94 \pm 130.54$ & 99.6 & 76.7 & $23.61 \pm 3.64$ \\
+800 & CERA-MAPPO & shared & $2165.94 \pm 130.54$ & 99.6 & 76.7 & $23.61 \pm 3.64$ \\
+800 & DRL+LS adaptation & native & $2173.77 \pm 116.90$ & 99.6 & 80.0 & $21.27 \pm 2.67$ \\
+800 & DRL+LS adaptation & shared & $2170.46 \pm 116.73$ & 99.6 & 80.0 & $22.91 \pm 2.93$ \\
+800 & OR-Tools adaptation & native & $885.66 \pm 95.70$ & 100.0 & 100.0 & $211.11 \pm 1.66$ \\
+800 & OR-Tools adaptation & shared & $885.54 \pm 95.59$ & 100.0 & 100.0 & $224.32 \pm 2.49$ \\
+800 & ACO adaptation & native & $3928.27 \pm 1422.14$ & 92.4 & 26.7 & $240.11 \pm 0.01$ \\
+800 & ACO adaptation & shared & $3867.48 \pm 1437.78$ & 92.4 & 26.7 & $254.32 \pm 3.20$ \\
+1000 & CERA-MAPPO & native & $2707.88 \pm 376.90$ & 99.1 & 70.0 & $22.32 \pm 3.87$ \\
+1000 & CERA-MAPPO & shared & $2707.88 \pm 376.90$ & 99.1 & 70.0 & $22.32 \pm 3.87$ \\
+1000 & DRL+LS adaptation & native & $2740.67 \pm 360.88$ & 99.2 & 73.3 & $19.59 \pm 3.34$ \\
+1000 & DRL+LS adaptation & shared & $2739.02 \pm 361.29$ & 99.2 & 73.3 & $21.55 \pm 3.38$ \\
+1000 & OR-Tools adaptation & native & $1124.29 \pm 112.47$ & 100.0 & 100.0 & $209.82 \pm 3.37$ \\
+1000 & OR-Tools adaptation & shared & $1124.24 \pm 112.45$ & 100.0 & 100.0 & $225.07 \pm 4.06$ \\
+1000 & ACO adaptation & native & $5083.65 \pm 1818.67$ & 91.9 & 13.3 & $240.12 \pm 0.01$ \\
+1000 & ACO adaptation & shared & $5017.23 \pm 1831.46$ & 91.9 & 13.3 & $256.32 \pm 3.55$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize\raggedright Six cases per size, five seeds within each case then case mean/sample SD; all 240 records. Pipeline time excludes separately reported preprocessing, checkpoint and graph load. Policies trained on Homberger are used without training or fine-tuning at the stress sizes.\par}
+\end{adjustwidth}
+\endgroup
+\end{table}

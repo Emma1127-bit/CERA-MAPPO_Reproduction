@@ -1,0 +1,70 @@
+% Pure presentation. Real use requires accepted source exports; this is not an acceptance receipt.
+\begingroup\fontsize{8}{9}\selectfont\setlength{\tabcolsep}{1.5pt}
+\begin{adjustwidth}{-2.25in}{0in}\centering
+\begin{longtable}{lrrrrrrrr}
+\caption{All 52 predeclared native/shared paired cost comparisons.}\label{tab:supp_paired}\\
+\toprule
+Study & Family & View & Comparator & Cases & \shortstack{$\Delta$\\{[pointwise 95\% CI]}} & \shortstack{Reduction\\(\%)} & Holm $p$ & $d_z$ \\
+\midrule
+\endfirsthead
+\toprule
+Study & Family & View & Comparator & Cases & \shortstack{$\Delta$\\{[pointwise 95\% CI]}} & \shortstack{Reduction\\(\%)} & Holm $p$ & $d_z$ \\
+\midrule
+\endhead
+ablations & Solomon-UAV & native & Without curriculum & 56 & -6.43 [-11.62, -1.24] & -2.07 & 0.023 & -0.332 \\
+ablations & Solomon-UAV & native & Without edge bias & 56 & 15.85 [7.64, 24.07] & 4.76 & $<0.001$ & 0.517 \\
+ablations & Solomon-UAV & native & Without hard projection & 56 & 74.01 [48.63, 99.38] & 18.90 & $<0.001$ & 0.781 \\
+ablations & Solomon-UAV & native & Without native repair & 56 & 3.16 [-2.61, 8.92] & 0.98 & 0.039 & 0.147 \\
+ablations & Solomon-UAV & native & Without workload term & 56 & -9.57 [-15.60, -3.55] & -3.11 & 0.020 & -0.425 \\
+ablations & Solomon-UAV & shared & Without curriculum & 56 & -6.43 [-11.62, -1.24] & -2.07 & 0.014 & -0.332 \\
+ablations & Solomon-UAV & shared & Without edge bias & 56 & 15.85 [7.64, 24.07] & 4.76 & $<0.001$ & 0.517 \\
+ablations & Solomon-UAV & shared & Without hard projection & 56 & 74.01 [48.63, 99.38] & 18.90 & $<0.001$ & 0.781 \\
+ablations & Solomon-UAV & shared & Without native repair & 56 & -9.54 [-15.34, -3.73] & -3.10 & 0.002 & -0.440 \\
+ablations & Solomon-UAV & shared & Without workload term & 56 & -9.57 [-15.60, -3.55] & -3.11 & 0.014 & -0.425 \\
+controls & CVRPLIB-UAV & native & ACO adaptation & 50 & -17.79 [-21.68, -13.89] & -8.20 & $<0.001$ & -1.298 \\
+controls & CVRPLIB-UAV & native & AM adaptation & 50 & 13.05 [8.43, 17.68] & 5.27 & $<0.001$ & 0.802 \\
+controls & CVRPLIB-UAV & native & DRL+LS adaptation & 50 & -4.31 [-7.49, -1.12] & -1.87 & 0.011 & -0.384 \\
+controls & CVRPLIB-UAV & native & OR-Tools adaptation & 50 & -120.99 [-139.32, -102.66] & -106.32 & $<0.001$ & -1.876 \\
+controls & CVRPLIB-UAV & native & HCV attention adaptation & 50 & 13.92 [9.52, 18.33] & 5.60 & $<0.001$ & 0.898 \\
+controls & CVRPLIB-UAV & native & Nearest feasible & 50 & 44.81 [36.33, 53.28] & 16.03 & $<0.001$ & 1.503 \\
+controls & CVRPLIB-UAV & native & Random feasible & 50 & 372.73 [320.15, 425.31] & 61.35 & $<0.001$ & 2.015 \\
+controls & CVRPLIB-UAV & shared & ACO adaptation & 50 & -25.77 [-29.85, -21.69] & -12.33 & $<0.001$ & -1.794 \\
+controls & CVRPLIB-UAV & shared & AM adaptation & 50 & -2.73 [-5.99, 0.53] & -1.18 & 0.382 & -0.238 \\
+controls & CVRPLIB-UAV & shared & DRL+LS adaptation & 50 & -2.73 [-5.99, 0.53] & -1.18 & 0.382 & -0.238 \\
+controls & CVRPLIB-UAV & shared & OR-Tools adaptation & 50 & -120.99 [-139.32, -102.67] & -106.33 & $<0.001$ & -1.876 \\
+controls & CVRPLIB-UAV & shared & HCV attention adaptation & 50 & -3.07 [-5.80, -0.34] & -1.32 & 0.089 & -0.319 \\
+controls & CVRPLIB-UAV & shared & Nearest feasible & 50 & 17.53 [11.08, 23.97] & 6.95 & $<0.001$ & 0.772 \\
+controls & CVRPLIB-UAV & shared & Random feasible & 50 & 172.31 [136.25, 208.37] & 42.33 & $<0.001$ & 1.358 \\
+controls & Homberger-UAV & native & ACO adaptation & 60 & 520.22 [377.81, 662.64] & 39.58 & $<0.001$ & 0.944 \\
+controls & Homberger-UAV & native & AM adaptation & 60 & 15.37 [9.04, 21.69] & 1.90 & $<0.001$ & 0.627 \\
+controls & Homberger-UAV & native & DRL+LS adaptation & 60 & 2.00 [-4.03, 8.02] & 0.25 & 0.289 & 0.086 \\
+controls & Homberger-UAV & native & OR-Tools adaptation & 60 & -427.11 [-461.68, -392.55] & -116.41 & $<0.001$ & -3.192 \\
+controls & Homberger-UAV & native & HCV attention adaptation & 60 & 13.29 [7.94, 18.65] & 1.65 & $<0.001$ & 0.641 \\
+controls & Homberger-UAV & native & Nearest feasible & 60 & 452.52 [326.14, 578.90] & 36.30 & $<0.001$ & 0.925 \\
+controls & Homberger-UAV & native & Random feasible & 60 & 2426.73 [2111.21, 2742.25] & 75.35 & $<0.001$ & 1.987 \\
+controls & Homberger-UAV & shared & ACO adaptation & 60 & 490.84 [349.36, 632.32] & 38.20 & $<0.001$ & 0.896 \\
+controls & Homberger-UAV & shared & AM adaptation & 60 & 1.22 [-4.81, 7.25] & 0.15 & 1.000 & 0.052 \\
+controls & Homberger-UAV & shared & DRL+LS adaptation & 60 & 1.22 [-4.81, 7.25] & 0.15 & 1.000 & 0.052 \\
+controls & Homberger-UAV & shared & OR-Tools adaptation & 60 & -427.12 [-461.68, -392.55] & -116.41 & $<0.001$ & -3.192 \\
+controls & Homberger-UAV & shared & HCV attention adaptation & 60 & -1.56 [-6.65, 3.53] & -0.20 & 1.000 & -0.079 \\
+controls & Homberger-UAV & shared & Nearest feasible & 60 & 430.85 [303.37, 558.33] & 35.18 & $<0.001$ & 0.873 \\
+controls & Homberger-UAV & shared & Random feasible & 60 & 2114.80 [1796.47, 2433.13] & 72.70 & $<0.001$ & 1.716 \\
+controls & Solomon-UAV & native & ACO adaptation & 56 & -51.37 [-65.18, -37.55] & -19.30 & $<0.001$ & -0.996 \\
+controls & Solomon-UAV & native & AM adaptation & 56 & 20.79 [11.37, 30.21] & 6.15 & $<0.001$ & 0.591 \\
+controls & Solomon-UAV & native & DRL+LS adaptation & 56 & 9.06 [0.10, 18.02] & 2.77 & 0.247 & 0.271 \\
+controls & Solomon-UAV & native & OR-Tools adaptation & 56 & -182.88 [-200.66, -165.11] & -135.88 & $<0.001$ & -2.755 \\
+controls & Solomon-UAV & native & HCV attention adaptation & 56 & 13.58 [8.00, 19.16] & 4.10 & $<0.001$ & 0.652 \\
+controls & Solomon-UAV & native & Nearest feasible & 56 & 93.38 [63.22, 123.54] & 22.73 & $<0.001$ & 0.829 \\
+controls & Solomon-UAV & native & Random feasible & 56 & 438.45 [412.58, 464.33] & 58.00 & $<0.001$ & 4.538 \\
+controls & Solomon-UAV & shared & ACO adaptation & 56 & -56.36 [-69.96, -42.75] & -21.58 & $<0.001$ & -1.110 \\
+controls & Solomon-UAV & shared & AM adaptation & 56 & 6.70 [-2.16, 15.56] & 2.07 & 1.000 & 0.203 \\
+controls & Solomon-UAV & shared & DRL+LS adaptation & 56 & 6.70 [-2.16, 15.56] & 2.07 & 1.000 & 0.203 \\
+controls & Solomon-UAV & shared & OR-Tools adaptation & 56 & -182.89 [-200.66, -165.11] & -135.88 & $<0.001$ & -2.755 \\
+controls & Solomon-UAV & shared & HCV attention adaptation & 56 & 0.99 [-4.52, 6.49] & 0.31 & 1.000 & 0.048 \\
+controls & Solomon-UAV & shared & Nearest feasible & 56 & 78.86 [48.79, 108.94] & 19.90 & $<0.001$ & 0.702 \\
+controls & Solomon-UAV & shared & Random feasible & 56 & 319.50 [286.83, 352.17] & 50.16 & $<0.001$ & 2.619 \\
+\bottomrule
+\end{longtable}
+\par\smallskip{\footnotesize\raggedright Delta is comparator minus CERA or removed-component minus full CERA. Intervals are pointwise 95\% t intervals for the mean paired difference. The percentage is ratio of mean costs with the comparator denominator. Wilcoxon p-values have Holm adjustment within 7 comparisons per main family/view and 5 per Solomon ablation view, eight families. Undefined values remain a dash.\par}
+\end{adjustwidth}
+\endgroup

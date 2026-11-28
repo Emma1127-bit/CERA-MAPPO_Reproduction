@@ -1,0 +1,45 @@
+% Pure presentation. Real use requires accepted source exports; this is not an acceptance receipt.
+\begingroup\fontsize{8}{9}\selectfont\setlength{\tabcolsep}{1.5pt}
+\begin{adjustwidth}{-2.25in}{0in}\centering
+\begin{longtable}{lrrrrr}
+\caption{Best-output costs and actual repair diagnostic observations.}\label{tab:supp_repair_outcomes}\\
+\toprule
+Family & Method & Repair & \shortstack{Raw before\\cost} & \shortstack{Best output\\cost} & \shortstack{Before minus\\best} \\
+\midrule
+\endfirsthead
+\toprule
+Family & Method & Repair & \shortstack{Raw before\\cost} & \shortstack{Best output\\cost} & \shortstack{Before minus\\best} \\
+\midrule
+\endhead
+\shortstack{CVRPLIB-\\UAV} & \shortstack{DRL+LS\\adaptation} & ordinary & $247.84 \pm 117.89$ & $230.48 \pm 117.07$ & $17.36 \pm 11.45$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{DRL+LS\\adaptation} & ordinary & $809.39 \pm 241.78$ & $796.01 \pm 243.18$ & $13.37 \pm 8.38$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{DRL+LS\\adaptation} & ordinary & $338.27 \pm 103.14$ & $326.54 \pm 102.47$ & $11.73 \pm 5.68$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{ACO\\adaptation} & shared & $217.00 \pm 117.56$ & $209.02 \pm 113.61$ & $7.98 \pm 6.31$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{AM\\adaptation} & shared & $247.84 \pm 117.89$ & $232.06 \pm 117.38$ & $15.78 \pm 9.84$ \\
+\shortstack{CVRPLIB-\\UAV} & CERA-MAPPO & shared & $255.75 \pm 118.92$ & $234.79 \pm 116.64$ & $20.96 \pm 12.77$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{DRL+LS\\adaptation} & shared & $247.84 \pm 117.89$ & $232.06 \pm 117.38$ & $15.78 \pm 9.84$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{OR-Tools\\adaptation} & shared & $113.80 \pm 56.65$ & $113.79 \pm 56.65$ & $0.00 \pm 0.00$ \\
+\shortstack{CVRPLIB-\\UAV} & \shortstack{HCV attention\\adaptation} & shared & $248.71 \pm 120.15$ & $231.72 \pm 118.51$ & $16.99 \pm 12.25$ \\
+\shortstack{CVRPLIB-\\UAV} & Nearest feasible & shared & $279.59 \pm 130.14$ & $252.31 \pm 129.25$ & $27.28 \pm 15.08$ \\
+\shortstack{CVRPLIB-\\UAV} & Random feasible & shared & $607.52 \pm 286.56$ & $407.10 \pm 232.90$ & $200.42 \pm 61.97$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{ACO\\adaptation} & shared & $1314.24 \pm 741.90$ & $1284.86 \pm 735.05$ & $29.38 \pm 19.85$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{AM\\adaptation} & shared & $809.39 \pm 241.78$ & $795.24 \pm 243.45$ & $14.15 \pm 8.79$ \\
+\shortstack{Homberger-\\UAV} & CERA-MAPPO & shared & $807.09 \pm 246.50$ & $794.02 \pm 248.06$ & $13.07 \pm 8.55$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{DRL+LS\\adaptation} & shared & $809.39 \pm 241.78$ & $795.24 \pm 243.45$ & $14.15 \pm 8.79$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{OR-Tools\\adaptation} & shared & $366.90 \pm 121.47$ & $366.90 \pm 121.47$ & $0.00 \pm 0.01$ \\
+\shortstack{Homberger-\\UAV} & \shortstack{HCV attention\\adaptation} & shared & $807.31 \pm 247.16$ & $792.46 \pm 249.64$ & $14.85 \pm 9.12$ \\
+\shortstack{Homberger-\\UAV} & Nearest feasible & shared & $1246.54 \pm 598.11$ & $1224.87 \pm 603.62$ & $21.67 \pm 9.30$ \\
+\shortstack{Homberger-\\UAV} & Random feasible & shared & $3220.75 \pm 1426.88$ & $2908.82 \pm 1429.22$ & $311.93 \pm 103.07$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{ACO\\adaptation} & shared & $266.11 \pm 57.82$ & $261.12 \pm 58.67$ & $4.99 \pm 2.10$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{AM\\adaptation} & shared & $338.27 \pm 103.14$ & $324.18 \pm 102.47$ & $14.09 \pm 6.68$ \\
+\shortstack{Solomon-\\UAV} & CERA-MAPPO & shared & $331.79 \pm 73.65$ & $317.48 \pm 74.97$ & $14.32 \pm 6.22$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{DRL+LS\\adaptation} & shared & $338.27 \pm 103.14$ & $324.18 \pm 102.47$ & $14.09 \pm 6.68$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{OR-Tools\\adaptation} & shared & $134.59 \pm 15.58$ & $134.59 \pm 15.58$ & $0.00 \pm 0.00$ \\
+\shortstack{Solomon-\\UAV} & \shortstack{HCV attention\\adaptation} & shared & $331.06 \pm 79.88$ & $318.46 \pm 81.30$ & $12.60 \pm 5.52$ \\
+\shortstack{Solomon-\\UAV} & Nearest feasible & shared & $410.86 \pm 138.30$ & $396.34 \pm 139.95$ & $14.52 \pm 8.36$ \\
+\shortstack{Solomon-\\UAV} & Random feasible & shared & $755.93 \pm 138.96$ & $636.98 \pm 166.61$ & $118.95 \pm 32.35$ \\
+\bottomrule
+\end{longtable}
+\par\smallskip{\footnotesize\raggedright Before cost is record.before.cost; best cost is diag.best\_cost checked against the accepted pipeline. Reduction is their difference, not a sum of accepted proposal deltas. Simulated annealing may accept uphill moves and later return an earlier best output; accepted delta sums can be positive or negative and are not gain shares. Repair seconds are the original diagnostic timer, distinct from outer stage/pipeline timing. Mean and sample SD use complete five-seed case means. No costs, time or best-output change are attributed to move kinds.\par}
+\end{adjustwidth}
+\endgroup

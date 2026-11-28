@@ -1,0 +1,21 @@
+% Pure presentation. Real use requires accepted source exports; this is not an acceptance receipt.
+\begin{table}[!htbp]
+\begingroup\fontsize{8}{10}\selectfont\setlength{\tabcolsep}{3pt}
+\begin{adjustwidth}{-2.25in}{0in}\centering
+\caption{Five component removals and the complete method on Solomon-UAV.}\label{tab:ablation}
+\begin{tabular}{lrrrrr}
+\toprule
+Condition & Raw cost & Native cost & Shared cost & \shortstack{Shared complete\\feasible (\%)} & \shortstack{Shared\\station CV} \\
+\midrule
+Full CERA-MAPPO & $331.79 \pm 73.65$ & $317.48 \pm 74.97$ & $317.48 \pm 74.97$ & 57.5 & 0.436 \\
+Without edge bias & $349.41 \pm 98.59$ & $333.33 \pm 99.94$ & $333.33 \pm 99.94$ & 57.5 & 0.431 \\
+Without hard projection & $494.30 \pm 210.48$ & $391.48 \pm 161.32$ & $391.48 \pm 161.32$ & 41.1 & 0.423 \\
+Without workload term & $320.78 \pm 65.68$ & $307.90 \pm 67.35$ & $307.90 \pm 67.35$ & 58.2 & 0.437 \\
+Without curriculum & $324.53 \pm 68.36$ & $311.05 \pm 69.76$ & $311.05 \pm 69.76$ & 59.3 & 0.437 \\
+Without native repair & $320.63 \pm 69.19$ & $320.63 \pm 69.19$ & $307.94 \pm 70.80$ & 58.9 & 0.431 \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize\raggedright All 56 cases, five seeds each, and all six conditions. Cost is mean plus/minus sample case SD. Raw rows are descriptive; the native/shared paired cost comparisons and original Holm adjustments are reported separately. Component conclusions concern Solomon-UAV.\par}
+\end{adjustwidth}
+\endgroup
+\end{table}

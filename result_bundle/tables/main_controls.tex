@@ -1,0 +1,39 @@
+% Pure presentation. Real use requires accepted source exports; this is not an acceptance receipt.
+\begin{table}[!htbp]
+\begingroup\fontsize{8}{10}\selectfont\setlength{\tabcolsep}{3pt}
+\begin{adjustwidth}{-2.25in}{0in}\centering
+\caption{Raw construction, native planning and common shared repair across the three families.}\label{tab:mainresults}
+\begin{tabular}{lrrrrrr}
+\toprule
+Family & Method & Raw cost & Native cost & Shared cost & \shortstack{Shared\\served (\%)} & \shortstack{Shared complete\\feasible (\%)} \\
+\midrule
+Solomon-UAV & OR-Tools adaptation & $134.59 \pm 15.58$ & $134.59 \pm 15.58$ & $134.59 \pm 15.58$ & 100.0 & 100.0 \\
+Solomon-UAV & ACO adaptation & $266.11 \pm 57.82$ & $266.11 \pm 57.82$ & $261.12 \pm 58.67$ & 98.6 & 71.8 \\
+Solomon-UAV & Nearest feasible & $410.86 \pm 138.30$ & $410.86 \pm 138.30$ & $396.34 \pm 139.95$ & 93.4 & 37.5 \\
+Solomon-UAV & Random feasible & $755.93 \pm 138.96$ & $755.93 \pm 138.96$ & $636.98 \pm 166.61$ & 90.0 & 25.7 \\
+Solomon-UAV & AM adaptation & $338.27 \pm 103.14$ & $338.27 \pm 103.14$ & $324.18 \pm 102.47$ & 97.7 & 60.7 \\
+Solomon-UAV & HCV attention adaptation & $331.06 \pm 79.88$ & $331.06 \pm 79.88$ & $318.46 \pm 81.30$ & 97.7 & 57.5 \\
+Solomon-UAV & DRL+LS adaptation & $338.27 \pm 103.14$ & $326.54 \pm 102.47$ & $324.18 \pm 102.47$ & 97.7 & 60.7 \\
+Solomon-UAV & CERA-MAPPO & $331.79 \pm 73.65$ & $317.48 \pm 74.97$ & $317.48 \pm 74.97$ & 98.0 & 57.5 \\
+Homberger-UAV & OR-Tools adaptation & $366.90 \pm 121.47$ & $366.90 \pm 121.47$ & $366.90 \pm 121.47$ & 100.0 & 100.0 \\
+Homberger-UAV & ACO adaptation & $1314.24 \pm 741.90$ & $1314.24 \pm 741.90$ & $1284.86 \pm 735.05$ & 97.5 & 48.7 \\
+Homberger-UAV & Nearest feasible & $1246.54 \pm 598.11$ & $1246.54 \pm 598.11$ & $1224.87 \pm 603.62$ & 96.3 & 48.3 \\
+Homberger-UAV & Random feasible & $3220.75 \pm 1426.88$ & $3220.75 \pm 1426.88$ & $2908.82 \pm 1429.22$ & 89.3 & 16.7 \\
+Homberger-UAV & AM adaptation & $809.39 \pm 241.78$ & $809.39 \pm 241.78$ & $795.24 \pm 243.45$ & 99.9 & 88.0 \\
+Homberger-UAV & HCV attention adaptation & $807.31 \pm 247.16$ & $807.31 \pm 247.16$ & $792.46 \pm 249.64$ & 99.8 & 87.0 \\
+Homberger-UAV & DRL+LS adaptation & $809.39 \pm 241.78$ & $796.01 \pm 243.18$ & $795.24 \pm 243.45$ & 99.9 & 88.0 \\
+Homberger-UAV & CERA-MAPPO & $807.09 \pm 246.50$ & $794.02 \pm 248.06$ & $794.02 \pm 248.06$ & 99.8 & 85.0 \\
+CVRPLIB-UAV & OR-Tools adaptation & $113.80 \pm 56.65$ & $113.80 \pm 56.65$ & $113.79 \pm 56.65$ & 100.0 & 100.0 \\
+CVRPLIB-UAV & ACO adaptation & $217.00 \pm 117.56$ & $217.00 \pm 117.56$ & $209.02 \pm 113.61$ & 100.0 & 100.0 \\
+CVRPLIB-UAV & Nearest feasible & $279.59 \pm 130.14$ & $279.59 \pm 130.14$ & $252.31 \pm 129.25$ & 100.0 & 100.0 \\
+CVRPLIB-UAV & Random feasible & $607.52 \pm 286.56$ & $607.52 \pm 286.56$ & $407.10 \pm 232.90$ & 100.0 & 100.0 \\
+CVRPLIB-UAV & AM adaptation & $247.84 \pm 117.89$ & $247.84 \pm 117.89$ & $232.06 \pm 117.38$ & 100.0 & 100.0 \\
+CVRPLIB-UAV & HCV attention adaptation & $248.71 \pm 120.15$ & $248.71 \pm 120.15$ & $231.72 \pm 118.51$ & 100.0 & 100.0 \\
+CVRPLIB-UAV & DRL+LS adaptation & $247.84 \pm 117.89$ & $230.48 \pm 117.07$ & $232.06 \pm 117.38$ & 100.0 & 100.0 \\
+CVRPLIB-UAV & CERA-MAPPO & $255.75 \pm 118.92$ & $234.79 \pm 116.64$ & $234.79 \pm 116.64$ & 100.0 & 100.0 \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize\raggedright Cost entries are family mean plus/minus sample SD of the five-seed case means;56/60/50 operating instances, five seeds each. Raw is descriptive. AM/DRL shared is a controlled duplicate. All complete outcomes and unweighted components are retained in supporting CSV.\par}
+\end{adjustwidth}
+\endgroup
+\end{table}

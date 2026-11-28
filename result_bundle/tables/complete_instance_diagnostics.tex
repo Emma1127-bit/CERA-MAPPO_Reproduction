@@ -1,0 +1,24 @@
+% Pure presentation. Real use requires accepted source exports; this is not an acceptance receipt.
+\begin{table}[!htbp]
+\begingroup\fontsize{8}{10}\selectfont\setlength{\tabcolsep}{3pt}
+\begin{adjustwidth}{-2.25in}{0in}\centering
+\caption{CERA construction and refinement outcomes on complete operating instances.}\label{tab:violation_breakdown}
+\begin{tabular}{lrrrrrr}
+\toprule
+Family & View & Served (\%) & \shortstack{Complete\\feasible (\%)} & Missing & Duplicates & Violation penalty \\
+\midrule
+Solomon-UAV & raw & 98.0 & 57.5 & 1.989 & 0.000 & 39.786 \\
+Solomon-UAV & native & 98.0 & 57.5 & 1.989 & 0.000 & 39.786 \\
+Solomon-UAV & shared & 98.0 & 57.5 & 1.989 & 0.000 & 39.786 \\
+Homberger-UAV & raw & 99.8 & 85.0 & 0.370 & 0.000 & 7.400 \\
+Homberger-UAV & native & 99.8 & 85.0 & 0.370 & 0.000 & 7.400 \\
+Homberger-UAV & shared & 99.8 & 85.0 & 0.370 & 0.000 & 7.400 \\
+CVRPLIB-UAV & raw & 100.0 & 100.0 & 0.000 & 0.000 & 0.000 \\
+CVRPLIB-UAV & native & 100.0 & 100.0 & 0.000 & 0.000 & 0.000 \\
+CVRPLIB-UAV & shared & 100.0 & 100.0 & 0.000 & 0.000 & 0.000 \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize\raggedright Five-seed means within cases, then family means with all cases retained. Served fraction uses the customer denominator; complete feasibility applies to the whole operating instance. Repair preserves the served customer multiset.\par}
+\end{adjustwidth}
+\endgroup
+\end{table}

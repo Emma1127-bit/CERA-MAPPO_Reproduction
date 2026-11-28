@@ -1,0 +1,8 @@
+﻿timer,aggregate_logged_job_seconds,expected_jobs,defined_jobs,expected_epochs,defined_epochs,parallel_elapsed_or_calendar_duration,overlapping_subtimers_not_added
+epoch_total_seconds,4175280.2259566374,70,70,35000,35000,False,True
+graph_factory_seconds,87433.05545992484,70,70,35000,35000,False,True
+rollout_seconds,2585085.467387447,70,70,35000,35000,False,True
+ppo_seconds,362921.91129538795,70,70,35000,35000,False,True
+validation_seconds,1135525.7853754854,70,70,35000,35000,False,True
+checkpoint_seconds,2716.660909408809,70,70,35000,35000,False,True
+epoch_compute_seconds,4171942.615881737,70,70,35000,35000,False,True
